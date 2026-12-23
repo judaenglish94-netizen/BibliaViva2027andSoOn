@@ -490,4 +490,588 @@ window.QUIZ_LIVROS['01_genesis'] = {
       feedbackErro: 'Segundo Gênesis 14.14, Abrão mobilizou 318 homens nascidos em sua casa e perseguiu os inimigos até Dã.'
     }
   ]
+  ,
+  // DIA 6: Gênesis 17, 18 e 19
+  6: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 17, qual sinal físico Deus estabeleceu como marca da sua aliança com Abraão e sua descendência?',
+      opcoes: ['A circuncisão', 'O uso de um anel de ouro', 'O jejum de sete dias', 'Uma tatuagem no ombro'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 17.10-11, Deus ordenou que todo homem fosse circuncidado como sinal da aliança entre Ele e a família de Abraão.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Deus mudou o nome de Abrão para Abraão e o de Sarai para Sara em Gênesis 17.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 17.5 e 17.15, Deus mudou os nomes para Abraão ("pai de muitas nações") e Sara.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual foi a reação de Sara ao ouvir, atrás da porta da tenda, que teria um filho na velhice?',
+      opcoes: ['Riu consigo mesma, duvidando', 'Saiu correndo para contar a Ló', 'Chorou de alegria imediatamente', 'Ofereceu um sacrifício no mesmo instante'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 18.12, Sara riu sozinha porque tanto ela quanto Abraão já eram muito idosos.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Na intercessão por Sodoma em Gênesis 18, qual foi o menor número de justos pelo qual Abraão pediu que Deus poupasse a cidade?',
+      opcoes: ['50 justos', '20 justos', '10 justos', '1 justo'],
+      correta: 2,
+      feedbackErro: 'Abraão começou em 50 e foi diminuindo até pedir que a cidade fosse poupada caso houvesse pelo menos 10 pessoas justas (Gênesis 18.32).'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual ordem os anjos deram a Ló e à sua família ao tirá-los de Sodoma?',
+      opcoes: [
+        'Que levassem todo o gado consigo',
+        'Que corressem para salvar a vida e não olhassem para trás',
+        'Que ficassem escondidos dentro da cidade',
+        'Que voltassem ao Egito'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 19.17, os anjos ordenaram: "Corram para salvar a vida! Não olhem para trás nem parem no vale".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que aconteceu com a esposa de Ló quando ela desobedeceu e olhou para trás?',
+      opcoes: ['Ficou cega', 'Transformou-se numa estátua de sal', 'Perdeu o caminho no deserto', 'Foi levada pelo vento'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 19.26, a mulher de Ló olhou para trás e virou uma estátua de sal.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Deus destruiu Sodoma e Gomorra com chuva de enxofre e fogo vindos do céu.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 19.24, o Senhor fez chover enxofre e fogo sobre Sodoma e Gomorra.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 18, o que Deus respondeu quando Sara riu da promessa de ter um filho?',
+      opcoes: [
+        '"Existe alguma coisa impossível para o Senhor?"',
+        '"Você não terá mais o filho."',
+        '"Esperem mais dez anos."',
+        '"Peça um sinal a Abraão."'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 18.14, o Senhor perguntou: "Existe alguma coisa difícil demais (impossível) para o Senhor?"'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantos homens (visitantes) apareceram diante da tenda de Abraão junto aos carvalhos de Manre?',
+      opcoes: ['Dois', 'Três', 'Quatro', 'Sete'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 18.2, Abraão levantou os olhos e viu três homens parados perto dele.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Para qual pequena cidade Ló pediu permissão para fugir durante a destruição de Sodoma?',
+      opcoes: ['Zoar', 'Betel', 'Hebrom', 'Berseba'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 19.20-22, Ló pediu para se refugiar em Zoar, que significa "pequena".'
+    }
+  ],
+
+  // DIA 7: Gênesis 20, 21 e 22
+  7: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gerar (Gênesis 20), que mentira Abraão repetiu sobre Sara para o rei Abimeleque?',
+      opcoes: ['Que ela era sua irmã', 'Que ela era sua tia', 'Que ela era estrangeira', 'Que ela era viúva'],
+      correta: 0,
+      feedbackErro: 'Assim como fizera no Egito, Abraão disse que Sara era sua irmã por medo de ser morto (Gênesis 20.2).'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual nome foi dado ao filho da promessa que nasceu para Abraão e Sara em Gênesis 21?',
+      opcoes: ['Ismael', 'Isaque', 'Jacó', 'Esaú'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 21.3, Abraão pôs no filho o nome de Isaque, que significa "riso".'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Quando Agar e Ismael foram mandados embora e a água acabou no deserto, Deus os abandonou à morte.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 21.17-19, Deus ouviu o choro do menino, consolou Agar e abriu os olhos dela para que visse um poço de água.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 22, qual grande prova de fé Deus pediu a Abraão?',
+      opcoes: [
+        'Que vendesse todos os seus rebanhos',
+        'Que levasse Isaque à região de Moriá e o oferecesse em sacrifício',
+        'Que construísse um muro em volta de Berseba',
+        'Que atravessasse o deserto sem água por 40 dias'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 22.2, Deus pôs Abraão à prova pedindo que oferecesse seu único filho, Isaque, no monte que Ele mostraria.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que Abraão respondeu quando Isaque perguntou onde estava o cordeiro para o sacrifício?',
+      opcoes: [
+        '"Deus mesmo providenciará o cordeiro."',
+        '"Compraremos na próxima cidade."',
+        '"Não precisaremos de cordeiro hoje."',
+        '"Está escondido na tenda."'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 22.8, Abraão respondeu cheio de fé: "Meu filho, Deus mesmo vai providenciar o cordeiro para o sacrifício".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que Deus providenciou para ser sacrificado no lugar de Isaque?',
+      opcoes: ['Um boi branco', 'Um carneiro preso pelos chifres no mato', 'Uma cabra montesa', 'Duas pombas'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 22.13, Abraão viu um carneiro preso pelos chifres em uma moita e o ofereceu no lugar de Isaque.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: O anjo do Senhor impediu Abraão de ferir Isaque no último instante.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 22.11-12, o anjo do Senhor chamou Abraão e disse: "Não faça nenhum mal ao menino".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quantos anos tinha Abraão quando Isaque nasceu?',
+      opcoes: ['75 anos', '86 anos', '100 anos', '120 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 21.5, Abraão tinha exatamente 100 anos quando Isaque nasceu.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantas cordeiras Abraão separou para Abimeleque como prova de que ele havia cavado o poço de Berseba?',
+      opcoes: ['Três', 'Cinco', 'Sete', 'Doze'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 21.28-31, Abraão separou sete cordeiras para confirmar que o poço era seu.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Qual nome Abraão deu ao lugar do monte Moriá onde o carneiro foi providenciado?',
+      opcoes: ['"O Senhor Providenciará"', '"Casa de Deus"', '"Poço do Juramento"', '"Pedra de Socorro"'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 22.14, Abraão chamou aquele lugar de "O Senhor Providenciará" (Jeová-Jiré).'
+    }
+  ],
+
+  // DIA 8: Gênesis 23, 24, 25 e 26 (Dia com 4 capítulos!)
+  8: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 23, qual propriedade Abraão comprou para sepultar sua esposa Sara?',
+      opcoes: ['A caverna de Macpela', 'O monte Sinai', 'O jardim do Éden', 'A cidade de Siquém'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 23.17-19, Abraão comprou o campo e a caverna de Macpela, perto de Hebrom, para sepultar Sara.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 24, que sinal o servo de Abraão pediu a Deus junto ao poço para reconhecer a esposa escolhida para Isaque?',
+      opcoes: [
+        'A moça que lhe desse água e também se oferecesse para dar água aos camelos',
+        'A moça que estivesse usando um vestido vermelho',
+        'A moça que soubesse tocar harpa',
+        'A moça que chegasse primeiro ao poço'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 24.14, ele pediu que a moça escolhida respondesse: "Beba, e eu darei água também aos seus camelos".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quem foi a moça que atendeu ao pedido do servo e se tornou esposa de Isaque?',
+      opcoes: ['Rebeca', 'Raquel', 'Lia', 'Zilpa'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 24.15-67, Rebeca deu água ao servo e aos camelos e viajou com ele para se casar com Isaque.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Por que Esaú vendeu seu direito de filho mais velho (primogenitura) a Jacó em Gênesis 25?',
+      opcoes: [
+        'Por causa de um prato de ensopado de lentilhas, pois estava com muita fome',
+        'Em troca de cem ovelhas',
+        'Para pagar uma dívida no Egito',
+        'Porque seu pai Isaque ordenou'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 25.29-34, Esaú chegou faminto do campo e desprezou seu direito de filho mais velho em troca de um prato de ensopado de lentilhas.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Rebeca deu à luz gêmeos — Esaú nasceu primeiro e Jacó nasceu segurando o calcanhar dele.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 25.25-26, Esaú saiu primeiro, todo ruivo e peludo, e Jacó veio logo atrás segurando o calcanhar do irmão.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual era a principal diferença de rotina entre Esaú e Jacó?',
+      opcoes: [
+        'Esaú era caçador e homem do campo; Jacó era calmo e vivia nas tendas',
+        'Esaú era pescador e Jacó era guerreiro',
+        'Ambos eram pastores de cavalos',
+        'Esaú morava no Egito e Jacó em Canaã'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 25.27, Esaú virou um caçador habilidoso que vivia no campo, enquanto Jacó era um homem sossegado que preferia ficar nas tendas.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 26, por que os filisteus tiveram inveja de Isaque em Gerar?',
+      opcoes: [
+        'Porque Deus o abençoou com colheitas cem vezes maiores e muitas riquezas',
+        'Porque ele construiu uma muralha maior que a deles',
+        'Porque ele trouxe ouro do Egito',
+        'Porque ele se tornou rei de Canaã'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 26.12-14, Isaque semeou e colheu cem vezes mais no mesmo ano, ficando muito rico, o que gerou inveja nos filisteus.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Quando os filisteus entulharam os poços de Abraão, Isaque declarou guerra imediata contra eles.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 26.17-22, Isaque evitou brigar: retirou-se pacificamente e continuou cavando novos poços até que deixassem de discutir com ele.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quanto Abraão pagou a Efrom pelo campo e pela caverna de Macpela?',
+      opcoes: ['100 peças de ouro', '400 moedas de prata', '700 bois', '1.000 siclos de cobre'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 23.16, Abraão pesou e pagou exatamente 400 moedas (siclos) de prata.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantos anos viveu Abraão no total?',
+      opcoes: ['127 anos', '145 anos', '175 anos', '200 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 25.7, Abraão morreu com 175 anos de idade.'
+    }
+  ],
+
+  // DIA 9: Gênesis 27, 28 e 29
+  9: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Como Jacó enganou Isaque para receber a bênção destinada a Esaú em Gênesis 27?',
+      opcoes: [
+        'Usou as roupas de Esaú e colocou pele de cabrito nas mãos e no pescoço',
+        'Fingiu que Esaú havia morrido',
+        'Trocou a comida de Isaque por veneno',
+        'Mandou Rebeca assinar um documento'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 27.15-16, Rebeca vestiu Jacó com roupas de Esaú e pôs peles de cabrito nos braços e pescoço dele para enganar o pai, que já não enxergava bem.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Por que Rebeca mandou Jacó fugir para a casa de seu irmão Labão em Harã?',
+      opcoes: [
+        'Porque Esaú planejava matar Jacó assim que o pai morresse',
+        'Porque faltava comida em Canaã',
+        'Para ele aprender a construir barcos',
+        'Para visitar o rei da região'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 27.41-43, Esaú odiou Jacó e decidiu matá-lo depois do luto pelo pai; por isso Rebeca enviou Jacó para Labão.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'No famoso sonho de Jacó em Betel (Gênesis 28), o que ele viu ligando a terra ao céu?',
+      opcoes: [
+        'Uma ponte de ouro',
+        'Uma escada por onde os anjos de Deus subiam e desciam',
+        'Uma torre de pedra',
+        'Um arco-íris gigante'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 28.12, Jacó sonhou com uma escada encostada na terra que chegava até o céu, com anjos subindo e descendo.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Em Betel, Jacó prometeu devolver a Deus a décima parte (dízimo) de tudo o que recebesse.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 28.22, Jacó prometeu que daria a Deus a décima parte de tudo o que o Senhor lhe desse.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Por qual filha de Labão Jacó se apaixonou e trabalhou sete anos para se casar?',
+      opcoes: ['Raquel', 'Lia', 'Rebeca', 'Bila'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 29.18, Jacó amava Raquel e combinou trabalhar sete anos para Labão em troca da mão dela.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Como Labão enganou Jacó na noite do casamento?',
+      opcoes: [
+        'Não deixou o casamento acontecer',
+        'Entregou Lia (a filha mais velha) no lugar de Raquel',
+        'Cobrou o dobro em moedas de prata',
+        'Mandou Jacó embora para Canaã'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 29.23-25, Labão trocou as noivas no escuro da noite e entregou Lia em vez de Raquel.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quantos anos ao todo Jacó trabalhou para Labão para poder ficar com Lia e também com Raquel?',
+      opcoes: ['7 anos', '10 anos', '14 anos', '20 anos'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 29.27-30, Jacó trabalhou sete anos por Lia e mais sete anos por Raquel, somando 14 anos.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: De acordo com Gênesis 29, os primeiros filhos de Jacó (Rúben, Simeão, Levi e Judá) foram filhos de Lia.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 29.31-35, Deus abençoou Lia primeiro, e ela deu à luz Rúben, Simeão, Levi e Judá.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: O que significa o nome "Betel", dado por Jacó ao lugar onde sonhou com a escada?',
+      opcoes: ['"Casa de Deus"', '"Rio da Paz"', '"Monte Santo"', '"Terra Prometida"'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 28.19, Betel significa literalmente "Casa de Deus" (antes a cidade se chamava Luz).'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Curiosidade (V/F): Os sete anos que Jacó trabalhou por Raquel pareceram apenas alguns dias para ele, de tanto que a amava.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 29.20, a Bíblia diz que aqueles sete anos pareceram apenas alguns dias porque Jacó a amava muito.'
+    }
+  ],
+
+  // DIA 10: Gênesis 30, 31 e 32
+  10: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual foi o primeiro filho que Raquel conseguiu ter com Jacó em Gênesis 30?',
+      opcoes: ['Benjamim', 'José', 'Dã', 'Naftali'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 30.22-24, Deus ouviu Raquel e ela deu à luz seu primeiro filho, a quem pôs o nome de José.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 31, por que Jacó decidiu fugir de Labão levando sua família e rebanhos?',
+      opcoes: [
+        'Porque Labão já não o tratava bem e Deus mandou Jacó voltar para a terra dos seus pais',
+        'Porque não havia mais pasto em Harã',
+        'Porque Raquel não gostava do clima frio',
+        'Porque José pediu para ver o mar'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 31.2-3, Jacó notou que a atitude de Labão mudara contra ele, e o Senhor ordenou que voltasse para a terra dos seus antepassados.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que Raquel levou escondido da casa de seu pai Labão quando fugiram?',
+      opcoes: ['Uma coroa de ouro', 'Os deuses (ídolos) do lar de seu pai', 'A espada de Labão', 'As chaves dos celeiros'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 31.19, Raquel roubou os ídolos domésticos do pai sem que Jacó soubesse.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: No capítulo 32, Jacó ficou com muito medo ao saber que Esaú vinha ao seu encontro com 400 homens.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 32.6-7, Jacó ficou assustado e aflito, e por isso dividiu o povo e os animais em dois grupos.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Com quem Jacó lutou durante toda a noite às margens do rio Jaboque em Gênesis 32?',
+      opcoes: ['Com um ladrão do deserto', 'Com um homem (anjo/Deus) até o amanhecer', 'Com seu irmão Esaú', 'Com Labão'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 32.24, Jacó ficou sozinho e lutou com um homem (manifestação divina) até o raiar do dia.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Para qual novo nome Deus mudou o nome de Jacó após a luta em Peniel?',
+      opcoes: ['Israel', 'Abraão', 'Salomão', 'Davi'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 32.28, o homem lhe disse: "O seu nome não será mais Jacó, mas sim Israel, pois você lutou com Deus e com os homens e venceu".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que Jacó disse que só faria depois de ser abençoado pelo ser com quem lutava?',
+      opcoes: ['Voltar para Harã', 'Deixá-lo ir embora', 'Pagar o dízimo', 'Construir um altar'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 32.26, Jacó disse firmemente: "Eu não deixo você ir embora enquanto não me abençoar".'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Jacó saiu mancando da luta porque teve o encaixe da coxa deslocado.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 32.25 e 32.31, a junta da coxa de Jacó foi deslocada e ele atravessou Peniel mancando.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantas vezes Jacó disse que Labão mudou o seu salário durante os anos em Harã?',
+      opcoes: ['Duas vezes', 'Cinco vezes', 'Dez vezes', 'Vinte vezes'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 31.7 e 31.41, Jacó reclamou que Labão mudou seu salário dez vezes.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Como se chama o lugar onde Jacó afirmou "Vi Deus face a face, mas a minha vida foi poupada"?',
+      opcoes: ['Peniel', 'Betel', 'Siquém', 'Hebrom'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 32.30, Jacó deu àquele lugar o nome de Peniel ("Rosto de Deus").'
+    }
+  ],
+
+  // DIA 11: Gênesis 33, 34 e 35
+  11: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Como Esaú reagiu ao reencontrar Jacó em Gênesis 33?',
+      opcoes: [
+        'Atacou o acampamento de Jacó',
+        'Correu ao encontro de Jacó, abraçou-o, beijou-o e choraram juntos',
+        'Recusou-se a falar com ele',
+        'Mandou prender Jacó'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 33.4, a ira de Esaú já havia passado: ele correu, abraçou Jacó, o beijou e os dois choraram.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: No encontro com Esaú, Jacó se curvou sete vezes até o chão em sinal de humildade e respeito.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 33.3, Jacó foi à frente de sua família e se curvou até o chão sete vezes ao se aproximar de Esaú.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 34, quais dois filhos de Jacó atacaram a cidade de Siquém para vingar sua irmã Diná?',
+      opcoes: ['Rúben e Judá', 'Simeão e Levi', 'Dã e Naftali', 'José e Benjamim'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 34.25, Simeão e Levi atacaram a cidade de Siquém usando engano e violência, o que deixou Jacó muito indignado.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Antes de subir para Betel em Gênesis 35, o que Jacó ordenou que sua família fizesse?',
+      opcoes: [
+        'Que jogassem fora os ídolos estrangeiros, se purificassem e trocassem de roupa',
+        'Que vendessem todos os camelos',
+        'Que escrevessem uma carta a Labão',
+        'Que construíssem um templo de ouro'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 35.2, Jacó mandou que jogassem fora todos os deuses estrangeiros, se purificassem e mudassem de roupa.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual foi o nome do último filho de Jacó, que nasceu pouco antes da morte de Raquel?',
+      opcoes: ['José', 'Benjamim', 'Issacar', 'Zebulom'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 35.18, Raquel chamou o filho de Benoni ("filho da minha tristeza"), mas Jacó lhe deu o nome de Benjamim.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Raquel morreu no parto de Benjamim e foi sepultada no caminho de Efrata (Belém).',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 35.19, Raquel morreu e foi sepultada na estrada para Efrata, isto é, Belém.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quantos filhos homens Jacó teve ao todo, registrados em Gênesis 35?',
+      opcoes: ['7 filhos', '10 filhos', '12 filhos', '14 filhos'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 35.22-26, a lista confirma exatamente 12 filhos de Jacó, que deram origem às 12 tribos de Israel.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quem se reuniu para sepultar Isaque quando ele morreu com 180 anos no final do capítulo 35?',
+      opcoes: [
+        'Apenas Jacó',
+        'Seus dois filhos, Esaú e Jacó',
+        'Apenas os servos de Hebrom',
+        'Labão e seus filhos'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 35.29, Esaú e Jacó se uniram novamente para sepultar seu pai Isaque.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Onde Jacó enterrou os ídolos estrangeiros e os brincos entregues por sua família?',
+      opcoes: ['Debaixo da grande árvore de carvalho perto de Siquém', 'No fundo do rio Jordão', 'Dentro da caverna de Macpela', 'No topo do monte Moriá'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 35.4, Jacó escondeu todos os ídolos e brincos debaixo da grande árvore perto de Siquém.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Com que idade morreu Isaque?',
+      opcoes: ['147 anos', '175 anos', '180 anos', '195 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 35.28, Isaque viveu 180 anos.'
+    }
+  ]
 };
