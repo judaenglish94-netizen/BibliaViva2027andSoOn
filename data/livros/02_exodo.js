@@ -459,5 +459,580 @@ window.QUIZ_LIVROS['02_exodo'] = {
       correta: 0,
       feedbackErro: 'Êxodo 9:27 traz a confissão momentânea do faraó, seguida de novo endurecimento.'
     }
+  ],
+  21: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi a oitava praga enviada sobre o Egito em Êxodo 10?',
+      opcoes: [
+        'Gafanhotos que devoraram o que restara da vegetação após o granizo',
+        'Rãs que cobriram todos os campos de trigo',
+        'Trevas que impediram qualquer movimento por uma semana',
+        'Morte dos animais de carga nas estradas'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 10:12–15 descreve os gafanhotos cobrindo a terra e consumindo o que sobrou.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como foi a nona praga (trevas) no Egito em Êxodo 10?',
+      opcoes: [
+        'Trevas tão densas que se podiam apalpar durante três dias, exceto em Gósen',
+        'Apenas uma névoa fraca ao entardecer',
+        'Um eclipse solar de dez minutos',
+        'Fumaça vinda dos fornos de Ramessés'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 10:21–23 destaca as trevas palpáveis por três dias e a luz em Gósen.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o faraó proibiu Moisés de voltar à sua presença sob pena de morte.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: em Êxodo 10:28, o faraó ameaça matar Moisés se o visse novamente.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que Deus orientou os israelitas a pedir aos vizinhos egípcios antes da saída (Êxodo 11)?',
+      opcoes: [
+        'Utensílios de prata e de ouro e vestes',
+        'Apenas sementes de cevada para o inverno',
+        'Escrituras de propriedade sobre o delta',
+        'Carros de guerra e armas de bronze'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 11:2 registra o pedido de joias e vestes, dando favor ao povo diante do Egito.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual seria o juízo final anunciado em Êxodo 11:4–5?',
+      opcoes: [
+        'A morte de todo primogênito no Egito, do filho do faraó ao da serva e dos animais',
+        'A destruição de todos os templos por terremoto',
+        'O bloqueio do porto de Alexandria por três anos',
+        'A perda da fala dos sacerdotes egípcios'
+      ],
+      correta: 0,
+      feedbackErro: 'A décima praga atinge os primogênitos em todo o Egito (Êxodo 11:4–6).'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual sinal protegia as casas dos israelitas na noite da Páscoa em Êxodo 12?',
+      opcoes: [
+        'O sangue do cordeiro passado nas ombreiras e na verga das portas',
+        'Um ramo de oliveira amarrado na janela',
+        'Cinza espalhada no pátio externo',
+        'Uma lâmpada acesa no telhado'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 12:7 e 12:13: o sangue era o sinal para que o destruidor passasse por cima.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como os israelitas deviam comer o cordeiro da Páscoa naquela primeira noite?',
+      opcoes: [
+        'Com cintos cingidos, sandálias nos pés, cajado na mão e pressa',
+        'Reclinados em banquetes longos com vinho fermentado',
+        'Apenas no dia seguinte, após o nascer do sol',
+        'Misturado com mel e frutas secas'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 12:11 descreve a postura de partida imediata.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Por quantos anos os filhos de Israel habitaram no Egito segundo Êxodo 12:40?',
+      opcoes: [
+        'Quatrocentos e trinta anos',
+        'Setenta anos',
+        'Duzentos anos',
+        'Mil anos'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 12:40–41 registra o período de 430 anos encerrado no mesmo dia.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: nenhum estrangeiro podia participar da Páscoa mesmo que fosse circuncidado.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Falso: Êxodo 12:48–49 permite que o estrangeiro circuncidado participe com a mesma lei.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que significa a consagração do primogênito exigida em Êxodo 13?',
+      opcoes: [
+        'Reconhecer que o primogênito pertence ao Senhor pelo livramento do Egito',
+        'Substituir o dízimo anual por tributo ao faraó',
+        'Impedir que o filho mais velho herdasse terras',
+        'Enviar todo primogênito para viver no deserto'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 13:1–2 e 13:14–15 ligam a consagração à memória da redenção.'
+    }
+  ],
+
+  22: [
+    {
+      tipo: 'central',
+      pergunta: 'Como Deus guiou o povo durante o dia e durante a noite ao sair do Egito (Êxodo 13)?',
+      opcoes: [
+        'Coluna de nuvem de dia e coluna de fogo de noite',
+        'Estrela fixa ao norte e tochas de resina',
+        'Mensageiros a cavalo à frente da coluna',
+        'Sinais de fumaça nos montes de Midiã'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 13:21–22 afirma que a coluna de nuvem e a de fogo nunca se apartaram do povo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que aconteceu quando o exército do faraó alcançou Israel junto ao mar em Êxodo 14?',
+      opcoes: [
+        'O anjo de Deus e a nuvem passaram para trás, separando os dois campos',
+        'O povo voltou imediatamente para Ramessés',
+        'Os egípcios recuaram sem entrar no vale',
+        'Moisés entregou as armas aos capitães'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 14:19–20 mostra a nuvem trazendo trevas ao Egito e luz a Israel.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Israel atravessou o mar em Êxodo 14?',
+      opcoes: [
+        'Em seco, com as águas formando muralhas à direita e à esquerda',
+        'Em barcos cedidos pelos pescadores locais',
+        'Nadando em pequenos grupos ao amanhecer',
+        'Por uma ponte de madeira improvisada'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 14:21–22 relata o vento oriental forte e a travessia em terra seca.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o cântico de Êxodo 15 celebra o Senhor como refúgio e vitória sobre o Egito.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 15:1–18 é o cântico de libertação de Moisés e do povo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como foi resolvido o problema das águas amargas de Mara em Êxodo 15?',
+      opcoes: [
+        'O Senhor mostrou uma árvore que Moisés lançou na água, tornando-a doce',
+        'Cavaram um poço profundo até encontrar água mineral',
+        'Misturaram sal marinho para filtrar o lodo',
+        'Voltaram a Elim sem beber'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 15:23–25 narra o episódio de Mara e o descanso posterior em Elim.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que Deus enviou do céu para alimentar o povo no deserto de Sim em Êxodo 16?',
+      opcoes: [
+        'Maná de manhã e codornizes ao entardecer',
+        'Trigo assado e figos secos',
+        'Mel silvestre e pão de cevada',
+        'Peixes secos trazidos pelo vento'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 16:12–15 descreve as codornizes à tarde e o maná pela manhã.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'O que acontecia se alguém guardasse o maná para o dia seguinte em dias comuns?',
+      opcoes: [
+        'Criava bichos e cheirava mal',
+        'Transformava-se em farinha integral',
+        'Perdia o sabor doce e virava pedra',
+        'Multiplicava-se em dobro'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 16:20 relata a desobediência e o estrago do maná guardado.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como a regra do maná preparava o povo para o sábado em Êxodo 16?',
+      opcoes: [
+        'No sexto dia recolhiam o dobro, e no sétimo não havia coleta no campo',
+        'No sábado recolhiam apenas à meia-noite',
+        'O maná caía em triplo no domingo',
+        'Cada tribo escolhia um dia livre por sorteio'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 16:22–26 estabelece o descanso sabático na provisão diária.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Refidim (Êxodo 17), como Deus deu água ao povo quando murmuraram por sede?',
+      opcoes: [
+        'Mandou Moisés ferir a rocha em Horebe com a vara',
+        'Abriu uma nascente sob a tenda de Arão',
+        'Fez chover durante três dias sem trovões',
+        'Enviou caravanas com odres de Midiã'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 17:5–6 relata a água brotando da rocha em Massá e Meribá.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: na batalha contra Amaleque, Arão e Hur sustentaram os braços de Moisés.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 17:12 mostra Moisés sentado numa pedra com os braços apoiados.'
+    }
+  ],
+
+  23: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual conselho Jetro deu a Moisés em Êxodo 18 sobre o julgamento das causas do povo?',
+      opcoes: [
+        'Escolher homens capazes e tementes a Deus para chefes de mil, cem, cinquenta e dez',
+        'Encerrar todos os processos apenas uma vez por ano',
+        'Transferir o poder judicial aos chefes egípcios',
+        'Proibir reclamações entre famílias'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 18:17–23 apresenta a delegação para evitar a exaustão de Moisés.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual vocação Deus anunciou para Israel ao chegar ao monte Sinai em Êxodo 19:5–6?',
+      opcoes: [
+        'Propriedade peculiar, reino de sacerdotes e nação santa',
+        'Império comercial sem fronteiras fixas',
+        'Exército mercenário a serviço das nações',
+        'Povo isolado sem leis civis'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 19:5–6 define a identidade pactual de Israel mediante a obediência.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Êxodo 19, o povo deveria purificar-se e respeitar limites ao redor do monte.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: havia advertência expressa contra tocar o monte na teofania (Êxodo 19:10–13).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o foco do primeiro mandamento em Êxodo 20:3?',
+      opcoes: [
+        'Não ter outros deuses diante da face do Senhor',
+        'Não trabalhar aos sábados',
+        'Honrar pai e mãe',
+        'Não prestar falso testemunho'
+      ],
+      correta: 0,
+      feedbackErro: 'O Decálogo começa reafirmando a exclusividade da aliança com YHWH.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Por que o quarto mandamento ordena guardar o dia de sábado em Êxodo 20:8–11?',
+      opcoes: [
+        'Porque em seis dias o Senhor fez os céus, a terra e o mar, e descansou no sétimo',
+        'Porque era o dia da colheita de uvas em Canaã',
+        'Para celebrar a coroação dos juízes',
+        'Para substituir as festas anuais'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 20:11 ancora o sábado na obra criadora de Deus.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual promessa acompanha o mandamento de honrar pai e mãe em Êxodo 20:12?',
+      opcoes: [
+        'Prolongamento dos dias na terra que o Senhor dá',
+        'Isenção de impostos no templo',
+        'Direito automático ao sacerdócio',
+        'Vitória sem batalhas em qualquer guerra'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 20:12 associa a honra aos pais à longevidade na terra da promessa.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como o povo reagiu aos trovões, relâmpagos e som da trombeta em Êxodo 20?',
+      opcoes: [
+        'Temeu, tremeu e pediu que Moisés falasse com eles, não Deus diretamente',
+        'Subiu ao cume do monte sem receio',
+        'Exigiu voltar ao Egito imediatamente',
+        'Construiu um altar de ouro ali mesmo'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 20:18–19 mostra o temor reverente e o papel mediador de Moisés.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era a orientação sobre altares no Livro da Aliança em Êxodo 20:24–26?',
+      opcoes: [
+        'Fazer altar de terra ou pedra não lavrada, sem degraus que expusessem nudez',
+        'Erguer altares de bronze com sete degraus',
+        'Usar apenas madeira de cedro importada',
+        'Construir altares subterrâneos'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 20:24–26 enfatiza simplicidade e reverência no culto.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o Livro da Aliança (Êxodo 21–23) trata de justiça social, restituição e cuidado com estrangeiros.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: as leis civis aplicam a aliança à vida prática e à proteção dos vulneráveis.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que Êxodo 23:20–21 promete sobre o anjo que vai adiante do povo?',
+      opcoes: [
+        'Guardar no caminho, levar ao lugar preparado e carregar o nome do Senhor',
+        'Substituir a liderança de Moisés por um rei',
+        'Eliminar todas as provas no deserto',
+        'Permitir alianças com os deuses locais'
+      ],
+      correta: 0,
+      feedbackErro: 'O anjo guarda a rota e exige atenção à sua voz (Êxodo 23:20–23).'
+    }
+  ],
+
+  24: [
+    {
+      tipo: 'central',
+      pergunta: 'Como foi ratificada a aliança no Sinai em Êxodo 24?',
+      opcoes: [
+        'Leitura do livro da aliança, resposta do povo ("Faremos e obedeceremos") e aspersão de sangue',
+        'Assinatura de um tratado com os cananeus',
+        'Queima das tábuas após o jejum',
+        'Sortear tribos diante do faraó'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 24:3–8 descreve a leitura, o compromisso do povo e o sangue da aliança.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: os anciãos de Israel viram o Deus de Israel e comeram e beberam na presença dele.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 24:9–11 relata a refeição pactual sem que fossem feridos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o propósito central do tabernáculo ordenado em Êxodo 25:8?',
+      opcoes: [
+        'Que Deus fizesse um santuário para habitar no meio do povo',
+        'Servir de fortaleza militar contra o Egito',
+        'Guardar apenas o tesouro real de ouro',
+        'Substituir a leitura da lei em família'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 25:8 resume a teologia da habitação divina entre os redimidos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que ficava dentro da arca da aliança segundo Êxodo 25?',
+      opcoes: [
+        'O testemunho (as tábuas da lei) que Deus daria a Moisés',
+        'A vara de Arão já florida e o cajado',
+        'Os rolos dos profetas menores',
+        'A coroa dos reis de Israel'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 25:16 e 25:21 vinculam a arca ao testemunho dado por Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Onde Deus prometeu falar com Moisés sobre a arca em Êxodo 25:22?',
+      opcoes: [
+        'De cima do propiciatório, entre os dois querubins',
+        'Na entrada externa do pátio',
+        'Sobre a pia de bronze',
+        'No topo da coluna de fumaça'
+      ],
+      correta: 0,
+      feedbackErro: 'O propiciatório era o ponto de encontro e mediação (Êxodo 25:22).'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual mobília do Lugar Santo sustentava doze pães da proposição?',
+      opcoes: [
+        'A mesa de madeira de acácia coberta de ouro puro',
+        'O altar de holocaustos no pátio',
+        'A bacia de bronze',
+        'O véu bordado em azul'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 25:23–30 descreve a mesa dos pães da presença.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era a função do candelabro (menorá) de ouro batido no tabernáculo?',
+      opcoes: [
+        'Iluminar continuamente a área à sua frente no Lugar Santo',
+        'Servir de incensário portátil nas marchas',
+        'Guardar as vestes sacerdotais',
+        'Marcar as horas do sábado'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 25:31–37 e 27:20–21 tratam da iluminação contínua com azeite puro.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que separava o Lugar Santo do Lugar Santíssimo no tabernáculo (Êxodo 26)?',
+      opcoes: [
+        'O véu tecido com fios azul, roxo, carmesim e linho fino, com querubins',
+        'Uma parede de pedra lavrada',
+        'Um portão de ferro batido',
+        'Apenas uma corda estendida'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 26:31–33 descreve o véu divisório do Santíssimo.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o altar dos holocaustos ficava no pátio externo e era feito de madeira de acácia e bronze.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 27:1–8 especifica o altar de bronze no átrio.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Quem Deus capacitou com sabedoria, entendimento e habilidade artesanal para a obra (Êxodo 31)?',
+      opcoes: [
+        'Bezalel e Aoliabe',
+        'Josué e Calebe',
+        'Nadabe e Abiú',
+        'Jetro e Gérson'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 31:1–6 destaca Bezalel (de Judá) e Aoliabe (de Dã).'
+    }
+  ],
+
+  25: [
+    {
+      tipo: 'central',
+      pergunta: 'Por que o povo fez o bezerro de ouro em Êxodo 32?',
+      opcoes: [
+        'Porque Moisés demorava a descer do monte e quiseram um símbolo visível para guiá-los',
+        'Porque receberam ordem escrita de Arão para abandonar a lei',
+        'Porque o ouro estava sobrando após o censo',
+        'Porque queriam pagar tributo aos midianitas'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 32:1 mostra a impaciência diante da demora de Moisés.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que Moisés fez com as tábuas da aliança ao ver o bezerro e a dança no arraial?',
+      opcoes: [
+        'Lançou-as das mãos e as quebrou ao pé do monte',
+        'Guardou-as dentro da arca selada',
+        'Entregou-as aos levitas para enterrar',
+        'Enviou-as de volta a Jetro'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 32:19 retrata a quebra das tábuas como sinal da aliança rompida.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Moisés intercedeu pelo povo, chegando a pedir perdão ou ser riscado do livro.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 32:30–32 registra a intercessão radical de Moisés.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi a resposta de Deus ao pedido de Moisés para ver a sua glória em Êxodo 33?',
+      opcoes: [
+        'Faria passar toda a sua bondade diante dele e proclamaria o seu nome, escondendo-o na fenda da rocha',
+        'Mostraria o rosto completo sem restrições',
+        'Cancelaria a presença no deserto',
+        'Enviaria apenas um sonho breve'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 33:18–23 une glória, bondade e proteção na fenda da rocha.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Deus se autodefiniu ao passar diante de Moisés em Êxodo 34:6–7?',
+      opcoes: [
+        'Misericordioso, compassivo, tardio em irar-se e grande em benignidade e fidelidade',
+        'Indiferente às culpas e às alianças',
+        'Acessível apenas por sacrifícios de ouro',
+        'Limitado ao território do Sinai'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 34:6–7 é o texto-chave sobre o caráter de Deus no Antigo Testamento.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Por que Moisés colocava um véu sobre o rosto após falar com o povo em Êxodo 34?',
+      opcoes: [
+        'Porque a pele do seu rosto resplandecia por ter falado com Deus',
+        'Para proteger-se da poeira do deserto',
+        'Por exigência dos sacerdotes egípcios',
+        'Porque havia contraído lepra temporária'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 34:29–35 descreve o resplendor e o uso do véu.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como foi a resposta de contribuição do povo para o tabernáculo em Êxodo 35–36?',
+      opcoes: [
+        'Tão abundante que Moisés precisou mandar deter as ofertas',
+        'Insuficiente, exigindo empréstimo forçado',
+        'Limitada apenas aos chefes das tribos',
+        'Recusada por causa do episódio do bezerro'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 36:5–7 registra que havia material mais do que suficiente.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que aconteceu quando o tabernáculo foi concluído e erguido em Êxodo 40?',
+      opcoes: [
+        'A nuvem cobriu a tenda e a glória do Senhor encheu o tabernáculo',
+        'O fogo consumiu o pátio por falta de ofertas',
+        'A arca foi transferida para Jerusalém',
+        'O povo iniciou imediatamente a travessia do Jordão'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:34–35 encerra o livro com a glória de Deus habitando no santuário.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: a nuvem sobre o tabernáculo indicava quando o povo devia partir ou permanecer.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 40:36–38 mostra a dependência contínua da direção de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual arco narrativo resume o livro de Êxodo como um todo?',
+      opcoes: [
+        'Da escravidão no Egito à redenção pela aliança e à habitação da glória de Deus no meio do povo',
+        'Da conquista completa de Canaã à divisão do reino',
+        'Do exílio na Babilônia ao retorno sob Ciro',
+        'Da criação do mundo ao dilúvio universal'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo costura libertação, lei/aliança e presença divina.'
+    }
   ]
+};
 };
