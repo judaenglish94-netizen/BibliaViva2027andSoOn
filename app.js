@@ -1,0 +1,427 @@
+// ===== CONFIGURAÇÃO SUPABASE =====
+const SUPABASE_URL = 'https://rhfjbsjdyhqynhqvfpyu.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_2-UtbBEP8o210WKQFxuDaQ_CN06UOhf';
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+// Data de início do plano (Dia 1) — ajuste se desejar
+const PLAN_START = new Date(2026, 11, 24); // 24/12/2026
+
+const state = {
+  mode: 'login',
+  user: null,
+  profile: null,
+  progress: {}, // { dia: { nota, status, data_conclusao } }
+  calMonth: new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), 1),
+  selectedDay: 1,
+  quiz: { day: 1, questions: [], index: 0, score: 0, lastCorrectIdx: -1 }
+};
+
+// ===== UTILITÁRIOS =====
+const $ = (id) => document.getElementById(id);
+const dateForDay = (day) => {
+  const d = new Date(PLAN_START);
+  d.setDate(d.getDate() + (day - 1));
+  return d;
+};
+const dayForDate = (dateObj) => {
+  const a = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), PLAN_START.getDate());
+  const b = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate());
+  return Math.floor((b - a) / 86400000) + 1;
+};
+const fmtDate = (d) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+const todayDay = () => Math.min(365, Math.max(1, dayForDate(new Date())));
+
+function getPlanItem(day) {
+  if (typeof PLANO_LEITURA !== 'undefined') {
+    const item = PLANO_LEITURA[day - 1] || PLANO_LEITURA[day];
+    if (item) {
+      return typeof item === 'string'
+        ? item
+        : (item.titulo || item.referencia || item.capitulos || `Dia ${day}`);
+    }
+  }
+  return `Leitura do Dia ${day}`;
+}
+
+function getQuestionsForDay(day) {
+  if (typeof QUESTOES_GENESIS !== 'undefined' && QUESTOES_GENESIS[day]) {
+    return QUESTOES_GENESIS[day];
+  }
+  return null;
+}
+
+// Embaralhamento com regra anti-repetição da mesma letra em sequência
+function prepareOptions(q, lastCorrectIdx) {
+  if (q.format === 'vf') {
+    return { opcoes: q.opcoes, correta: q.correta };
+  }
+  let indexed = q.opcoes.map((txt, i) => ({ txt, ok: i === q.correta }));
+  let attempt = 0;
+  let newCorrectIdx = -1;
+  do {
+    for (let i = indexed.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+    }
+    newCorrectIdx = indexed.findIndex((o) => o.ok);
+    attempt++;
+  } while (newCorrectIdx === lastCorrectIdx && attempt < 12);
+
+  return { opcoes: indexed.map((o) => o.txt), correta: newCorrectIdx };
+}
+
+// ===== MODAIS PADRONIZADOS (SEM ALERT DO NAVEGADOR) =====
+function openNotice(title, message) {
+  $('modal-notice-title').textContent = title;
+  $('modal-notice-msg').textContent = message;
+  $('modal-notice').classList.remove('hidden');
+}
+function closeModal(id) {
+  $(id).classList.add('hidden');
+}
+// Fecha ao clicar fora do card
+document.querySelectorAll('.modal-backdrop').forEach((el) => {
+  el.addEventListener('click', (e) => {
+    if (e.target === el) el.classList.add('hidden');
+  });
+});
+
+// ===== NAVEGAÇÃO =====
+function showPanel(name) {
+  document.querySelectorAll('.panel').forEach((p) => p.classList.remove('active'));
+  $(`view-${name}`).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach((b) => {
+    b.classList.toggle('active', b.dataset.view === name);
+  });
+  if (name === 'report') renderReport();
+  if (name === 'admin') renderAdmin();
+}
+
+// ===== AUTENTICAÇÃO =====
+$('tab-login').onclick = () => {
+  state.mode = 'login';
+  $('tab-login').classList.add('active');
+  $('tab-signup').classList.remove('active');
+  $('auth-submit').textContent = 'Entrar';
+  $('auth-error').classList.add('hidden');
+};
+$('tab-signup').onclick = () => {
+  state.mode = 'signup';
+  $('tab-signup').classList.add('active');
+  $('tab-login').classList.remove('active');
+  $('auth-submit').textContent = 'Criar conta';
+  $('auth-error').classList.add('hidden');
+};
+
+$('auth-form').onsubmit = async (e) => {
+  e.preventDefault();
+  const rawUser = $('auth-user').value.trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
+  const password = $('auth-pass').value;
+  const email = `${rawUser}@biblia.com`;
+  const errBox = $('auth-error');
+  errBox.classList.add('hidden');
+
+  if (rawUser.length < 3) {
+    errBox.textContent = 'Use pelo menos 3 caracteres no usuário.';
+    errBox.classList.remove('hidden');
+    return;
+  }
+
+  let res;
+  if (state.mode === 'signup') {
+    res = await sb.auth.signUp({ email, password, options: { data: { username: rawUser } } });
+  } else {
+    res = await sb.auth.signInWithPassword({ email, password });
+  }
+
+  if (res.error) {
+    errBox.textContent = res.error.message;
+    errBox.classList.remove('hidden');
+    return;
+  }
+  await initSession(res.data.user);
+};
+
+$('btn-logout').onclick = async () => {
+  await sb.auth.signOut();
+  state.user = null;
+  state.profile = null;
+  state.progress = {};
+  $('main-shell').classList.add('hidden');
+  $('view-auth').classList.add('active');
+};
+
+async function initSession(user) {
+  state.user = user;
+  $('view-auth').classList.remove('active');
+  $('main-shell').classList.remove('hidden');
+  $('header-user').textContent = `@${(user.email || '').split('@')[0]}`;
+
+  const { data: prof } = await sb.from('profiles').select('*').eq('id', user.id).single();
+  state.profile = prof || null;
+  $('btn-admin-nav').classList.toggle('hidden', !(prof && prof.role === 'admin'));
+
+  await loadProgress();
+  state.selectedDay = todayDay();
+  renderCalendar();
+  renderSelectedDay();
+  showPanel('home');
+}
+
+async function loadProgress() {
+  const { data } = await sb.from('progresso_usuario').select('*').eq('user_id', state.user.id);
+  state.progress = {};
+  (data || []).forEach((row) => {
+    state.progress[row.dia] = row;
+  });
+}
+
+// ===== CALENDÁRIO =====
+function renderCalendar() {
+  const y = state.calMonth.getFullYear();
+  const m = state.calMonth.getMonth();
+  $('cal-title').textContent = state.calMonth.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' });
+  const container = $('cal-days');
+  container.innerHTML = '';
+
+  const firstWeekday = new Date(y, m, 1).getDay();
+  const daysInMonth = new Date(y, m + 1, 0).getDate();
+  for (let i = 0; i < firstWeekday; i++) {
+    const empty = document.createElement('div');
+    empty.className = 'cal-day empty';
+    container.appendChild(empty);
+  }
+
+  const nowDay = todayDay();
+  for (let d = 1; d <= daysInMonth; d++) {
+    const curDate = new Date(y, m, d);
+    const planDay = dayForDate(curDate);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'cal-day';
+    btn.textContent = d;
+
+    if (planDay < 1 || planDay > 365) {
+      btn.disabled = true;
+      btn.style.opacity = '0.28';
+    } else {
+      const prog = state.progress[planDay];
+      if (prog) {
+        btn.classList.add(prog.status === 'recuperado' ? 'yellow' : 'green');
+      } else if (planDay < nowDay) {
+        btn.classList.add('red');
+      }
+      if (planDay === state.selectedDay) btn.classList.add('selected');
+      btn.onclick = () => {
+        state.selectedDay = planDay;
+        renderCalendar();
+        renderSelectedDay();
+      };
+    }
+    container.appendChild(btn);
+  }
+}
+
+$('cal-prev').onclick = () => { state.calMonth.setMonth(state.calMonth.getMonth() - 1); renderCalendar(); };
+$('cal-next').onclick = () => { state.calMonth.setMonth(state.calMonth.getMonth() + 1); renderCalendar(); };
+
+function renderSelectedDay() {
+  const day = state.selectedDay;
+  $('selected-day-pill').textContent = `Dia ${day} de 365`;
+  $('selected-day-title').textContent = getPlanItem(day);
+  $('selected-day-date').textContent = fmtDate(dateForDay(day));
+
+  const prog = state.progress[day];
+  $('stat-score').textContent = prog ? `${prog.nota}/10` : '—';
+  $('stat-done').textContent = `${Object.keys(state.progress).length}/365`;
+
+  const qs = getQuestionsForDay(day);
+  $('btn-start-quiz').disabled = !qs;
+  $('quiz-unavailable').classList.toggle('hidden', !!qs);
+}
+
+// ===== QUIZ =====
+$('btn-start-quiz').onclick = () => startQuiz(state.selectedDay);
+$('btn-quiz-exit').onclick = () => showPanel('home');
+
+function startQuiz(day) {
+  const raw = getQuestionsForDay(day);
+  if (!raw) return;
+  state.quiz = { day, questions: raw, index: 0, score: 0, lastCorrectIdx: -1 };
+  showPanel('quiz');
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = state.quiz.questions[state.quiz.index];
+  const prepared = prepareOptions(q, state.quiz.lastCorrectIdx);
+  state.quiz.currentCorrect = prepared.correta;
+  state.quiz.currentFeedback = q.feedbackErro;
+
+  $('quiz-progress').textContent = `${state.quiz.index + 1} / ${state.quiz.questions.length}`;
+  $('quiz-tag').textContent = q.tipo === 'curiosidade' ? 'Curiosidade' : 'Central';
+  $('quiz-bar-fill').style.width = `${(state.quiz.index / state.quiz.questions.length) * 100}%`;
+  $('quiz-question').textContent = q.pergunta;
+  $('quiz-feedback').classList.add('hidden');
+  $('btn-quiz-next').classList.add('hidden');
+
+  const optsDiv = $('quiz-options');
+  optsDiv.innerHTML = '';
+  const letters = ['A', 'B', 'C', 'D'];
+  prepared.opcoes.forEach((txt, idx) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'opt-btn';
+    btn.innerHTML = `<span class="opt-letter">${q.format === 'vf' ? '•' : letters[idx]}</span><span>${txt}</span>`;
+    btn.onclick = () => answerQuestion(idx, btn);
+    optsDiv.appendChild(btn);
+  });
+}
+
+function answerQuestion(idx, clickedBtn) {
+  const all = document.querySelectorAll('.opt-btn');
+  all.forEach((b) => (b.disabled = true));
+  const correctIdx = state.quiz.currentCorrect;
+  state.quiz.lastCorrectIdx = correctIdx;
+
+  if (idx === correctIdx) {
+    clickedBtn.classList.add('correct');
+    state.quiz.score++;
+  } else {
+    clickedBtn.classList.add('wrong');
+    all[correctIdx].classList.add('correct');
+    const fb = $('quiz-feedback');
+    fb.textContent = state.quiz.currentFeedback;
+    fb.classList.remove('hidden');
+  }
+  $('btn-quiz-next').textContent = state.quiz.index + 1 < state.quiz.questions.length ? 'Próxima' : 'Ver Resultado';
+  $('btn-quiz-next').classList.remove('hidden');
+}
+
+$('btn-quiz-next').onclick = async () => {
+  state.quiz.index++;
+  if (state.quiz.index < state.quiz.questions.length) {
+    renderQuestion();
+  } else {
+    await finishQuiz();
+  }
+};
+
+async function finishQuiz() {
+  const { day, score } = state.quiz;
+  const existing = state.progress[day];
+  const bestNota = existing ? Math.max(existing.nota, score) : score;
+  const status = day < todayDay() ? 'recuperado' : 'concluido';
+
+  await sb.from('progresso_usuario').upsert({
+    user_id: state.user.id,
+    dia: day,
+    nota: bestNota,
+    status: existing ? existing.status : status,
+    data_conclusao: new Date().toISOString()
+  }, { onConflict: 'user_id,dia' });
+
+  await loadProgress();
+  renderCalendar();
+  renderSelectedDay();
+
+  $('result-score').textContent = `${score} / 10`;
+  $('result-best').textContent = `Melhor nota registrada no Dia ${day}: ${bestNota}/10`;
+  showPanel('result');
+}
+
+$('btn-result-retry').onclick = () => startQuiz(state.quiz.day);
+$('btn-result-home').onclick = () => showPanel('home');
+
+// ===== RELATÓRIO E ADMIN =====
+function renderReport() {
+  const values = Object.values(state.progress);
+  const green = values.filter((v) => v.status === 'concluido').length;
+  const yellow = values.filter((v) => v.status === 'recuperado').length;
+  const nowDay = todayDay();
+  let red = 0;
+  for (let d = 1; d < nowDay; d++) if (!state.progress[d]) red++;
+  const avg = values.length ? (values.reduce((s, v) => s + v.nota, 0) / values.length).toFixed(1) : '0.0';
+  const pct = ((values.length / 365) * 100).toFixed(1);
+
+  $('rep-green').textContent = green;
+  $('rep-yellow').textContent = yellow;
+  $('rep-red').textContent = red;
+  $('rep-avg').textContent = avg;
+  $('rep-bar-fill').style.width = `${pct}%`;
+  $('rep-pct').textContent = `${pct}% concluído (${values.length} de 365 dias)`;
+
+  const list = $('rep-list');
+  list.innerHTML = '';
+  values.sort((a, b) => b.dia - a.dia).forEach((v) => {
+    const row = document.createElement('div');
+    row.className = 'rep-item';
+    const dot = v.status === 'recuperado' ? '🟡' : '🟢';
+    row.innerHTML = `<span>${dot} Dia ${v.dia} — ${getPlanItem(v.dia)}</span><strong>${v.nota}/10</strong>`;
+    list.appendChild(row);
+  });
+}
+
+async function renderAdmin() {
+  const list = $('admin-list');
+  list.innerHTML = '<div class="muted small">Carregando...</div>';
+  const { data } = await sb.from('profiles').select('id, username, role');
+  list.innerHTML = '';
+  (data || []).forEach((u) => {
+    const row = document.createElement('div');
+    row.className = 'rep-item';
+    row.innerHTML = `<span>${u.username || u.id}</span><strong>${u.role || 'user'}</strong>`;
+    list.appendChild(row);
+  });
+}
+
+document.querySelectorAll('.nav-btn').forEach((b) => {
+  b.onclick = () => showPanel(b.dataset.view);
+});
+$('btn-admin-nav').onclick = () => showPanel('admin');
+
+// ===== INSTALAÇÃO PWA (ANDROID DIRETO + iOS MODAL) =====
+let deferredInstallPrompt = null;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  openNotice('Aplicativo instalado!', 'O Bíblia Viva foi adicionado à sua tela inicial.');
+});
+
+const btnAndroid = $('btn-install-android');
+if (btnAndroid) {
+  btnAndroid.onclick = async () => {
+    if (deferredInstallPrompt) {
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+    } else {
+      openNotice(
+        'Instalar no Android',
+        'Se o app ainda não estiver instalado, toque no menu do Chrome (⋮) e selecione "Instalar aplicativo" ou "Adicionar à tela inicial".'
+      );
+    }
+  };
+}
+
+const btnIos = $('btn-install-ios');
+if (btnIos) {
+  btnIos.onclick = () => {
+    $('modal-ios').classList.remove('hidden');
+  };
+}
+
+// Service Worker
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
+// Auto-login
+sb.auth.getSession().then(({ data }) => {
+  if (data.session?.user) initSession(data.session.user);
+});
