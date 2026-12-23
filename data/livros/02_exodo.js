@@ -1033,5 +1033,464 @@ window.QUIZ_LIVROS['02_exodo'] = {
       correta: 0,
       feedbackErro: 'Êxodo costura libertação, lei/aliança e presença divina.'
     }
+  ],
+  26: [
+    {
+      tipo: 'central',
+      pergunta: 'Que ordem Deus deu em Êxodo 28 sobre as vestes sagradas de Arão e dos seus filhos?',
+      opcoes: [
+        'Fazer vestes para glória e ornamento, consagrando-os para o sacerdócio',
+        'Usar apenas túnicas de lã cinza sem bordados',
+        'Vestir armaduras de ferro durante os sacrifícios',
+        'Trocar de veste a cada hora do dia'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 28:2–4 destaca a solenidade e a consagração das vestes sacerdotais.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que havia no peitoral do juízo que Arão levava sobre o coração?',
+      opcoes: [
+        'Doze pedras preciosas engastadas em ouro, representando as doze tribos de Israel',
+        'As tábuas inteiras do Decálogo em miniatura',
+        'Um espelho de bronze polido',
+        'A chave da arca da aliança'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 28:15–21 descreve o peitoral com os nomes das doze tribos.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o turbante de Arão levava uma lâmina de ouro com a inscrição "Santidade ao Senhor".',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 28:36–38 registra a placa frontal consagrada a YHWH.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o sentido da unção e da aspersão de sangue na consagração sacerdotal (Êxodo 29)?',
+      opcoes: [
+        'Separar os sacerdotes para o serviço santo e purificar o altar',
+        'Conceder-lhes poder hereditário sobre a terra',
+        'Substituir a intercessão de Moisés para sempre',
+        'Dispensar as ofertas diárias'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 29 une purificação, unção com óleo e oferta pelo pecado.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que eram os holocaustos contínuos descritos em Êxodo 29:38–42?',
+      opcoes: [
+        'Dois cordeiros de um ano oferecidos diariamente: um de manhã e outro ao entardecer',
+        'Um touro inteiro oferecido apenas no ano novo',
+        'Ofertas de incenso feitas apenas por levitas não consagrados',
+        'Sacrifícios voluntários fora do pátio'
+      ],
+      correta: 0,
+      feedbackErro: 'O sacrifício contínuo marcava a dependência diária do povo (Êxodo 29:38–42).'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'De que era feito o altar do incenso no interior do Lugar Santo (Êxodo 30)?',
+      opcoes: [
+        'Madeira de acácia coberta de ouro puro',
+        'Pedra bruta sem cobertura',
+        'Bronze fundido com quatro chifres',
+        'Mármore branco lavrado'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 30:1–3 descreve o altar do incenso diante do véu.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era a função da bacia (pia) de bronze entre a tenda e o altar?',
+      opcoes: [
+        'Permitir que Arão e seus filhos lavassem as mãos e os pés para não morrerem',
+        'Guardar a água potável das caravanas',
+        'Servir de reservatório para o azeite das lâmpadas',
+        'Esfriar os instrumentos de metal'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 30:17–21 vincula a lavagem à pureza exigida no serviço sagrado.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o preço do resgate / oferta do censo em Êxodo 30:13–15?',
+      opcoes: [
+        'Meio siclo, igual para ricos e pobres, sem acréscimo nem redução',
+        'Um décimo das colheitas de cada família',
+        'Valor proporcional ao número de servos',
+        'Isenção total para os moradores das cidades'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 30:15 enfatiza a igualdade diante de Deus no resgate.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o óleo da unção sagrada podia ser reproduzido livremente para uso comum.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Falso: Êxodo 30:31–33 proíbe imitar ou aplicar o óleo santo em pessoas comuns.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Que sinal perpétuo Deus confirmou em Êxodo 31:12–17 junto às instruções finais do tabernáculo?',
+      opcoes: [
+        'O sábado, como sinal entre Deus e os filhos de Israel',
+        'O arco-íris sobre o Monte Sinai',
+        'A troca do calendário lunar pelo solar',
+        'A construção de muralhas em Refidim'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 31:13 e 31:17 apresentam o sábado como sinal de santificação e descanso.'
+    }
+  ],
+
+  27: [
+    {
+      tipo: 'central',
+      pergunta: 'O que Arão respondeu a Moisés sobre a origem do bezerro de ouro em Êxodo 32:22–24?',
+      opcoes: [
+        'Minimizou sua responsabilidade, dizendo que lançou o ouro no fogo e saiu o bezerro',
+        'Assumiu integralmente a culpa sem citar o povo',
+        'Alegou que o faraó havia ordenado o molde',
+        'Disse que foi um sonho profético'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 32:24 é um exemplo clássico de evasiva diante da culpa.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Moisés tratou o bezerro de ouro depois de quebrar as tábuas?',
+      opcoes: [
+        'Queimou-o no fogo, moeu-o até virar pó, espalhou-o na água e deu ao povo para beber',
+        'Derreteu-o para fazer o candelabro',
+        'Enterrou-o sob o altar de bronze',
+        'Entregou-o aos chefes de Judá'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 32:20 expõe a impotência do ídolo e o juízo sobre a apostasia.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: a tribo de Levi atendeu ao chamado de Moisés em Êxodo 32:26–29.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: os levitas se colocaram ao lado do Senhor e foram consagrados naquele dia.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi o dilema de presença levantado em Êxodo 33:1–3?',
+      opcoes: [
+        'Deus prometeu a terra, mas disse que não subiria no meio do povo por ser de dura cerviz',
+        'Deus cancelou a promessa de Canaã e mandou voltar ao Egito',
+        'O povo recusou entrar na terra sem um rei',
+        'A arca foi destruída antes da partida'
+      ],
+      correta: 0,
+      feedbackErro: 'Para Moisés, a terra sem a presença de Deus não bastava (Êxodo 33:15–16).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que era a "tenda da congregação" armada fora do arraial em Êxodo 33:7–11?',
+      opcoes: [
+        'Um espaço provisório onde Moisés buscava o Senhor e falava com ele face a face',
+        'O depósito de armas das doze tribos',
+        'A residência oficial dos juízes de mil',
+        'Um celeiro para o maná excedente'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 33:7–11 mostra a intimidade de Moisés enquanto o tabernáculo ainda não estava pronto.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Quem permanecia junto à tenda da congregação como jovem auxiliar de Moisés?',
+      opcoes: [
+        'Josué, filho de Num',
+        'Eleazar, filho de Arão',
+        'Calebe, filho de Jefoné',
+        'Otniel, filho de Quenaz'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 33:11 cita Josué, filho de Num, sem se apartar da tenda.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Por que Deus mandou lavrar duas novas tábuas de pedra semelhantes às primeiras (Êxodo 34)?',
+      opcoes: [
+        'Para renovar a aliança escrevendo nelas as palavras que estavam nas tábuas quebradas',
+        'Para registrar o censo militar de Israel',
+        'Para substituir os sacrifícios por textos',
+        'Para enviar cópias aos reinos vizinhos'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 34:1 e 34:28 mostram a graça da renovação pactual.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual advertência contra o sincretismo aparece em Êxodo 34:12–16?',
+      opcoes: [
+        'Não fazer aliança com os moradores da terra nem se prostrar diante de seus deuses',
+        'Comerciar apenas com portos fenícios',
+        'Adotar os altares altos após a conquista',
+        'Proibir casamentos dentro da própria tribo'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 34:12–16 protege a exclusividade da adoração a YHWH.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Moisés ficou quarenta dias e quarenta noites no monte sem comer pão nem beber água.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Êxodo 34:28 registra esse período de jejum na renovação da aliança.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que o véu de Moisés em Êxodo 34:33–35 revela sobre sua relação com o povo?',
+      opcoes: [
+        'Ele tirava o véu ao falar com Deus e o recolocava ao terminar de falar com o povo',
+        'Ele usava o véu o tempo todo, inclusive diante de Deus',
+        'O véu era um adorno real exigido por Arão',
+        'Ele só tirava o véu durante as batalhas'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 34:34–35 detalha o contraste entre acesso direto a Deus e mediação ao povo.'
+    }
+  ],
+
+  28: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi a primeira instrução de Moisés ao convocar a congregação em Êxodo 35?',
+      opcoes: [
+        'Relembrar a guarda do sábado e convidar a ofertas voluntárias de coração disposto',
+        'Sortear os chefes militares para a travessia',
+        'Organizar o censo de todos os rebanhos',
+        'Suspender a leitura da lei por um ano'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 35:1–5 liga descanso sabático e generosidade voluntária.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Quem contribuiu para a obra do tabernáculo segundo Êxodo 35:21–29?',
+      opcoes: [
+        'Homens e mulheres dispostos, trazendo metais, tecidos, peles, madeira, pedras e fiado',
+        'Apenas os anciãos de Judá e Efraim',
+        'Somente os artesãos treinados no Egito',
+        'Apenas quem possuía rebanhos acima de cem cabeças'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 35 destaca a participação comunitária, inclusive das mulheres habilidosas.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Êxodo 36–39, a execução do tabernáculo é narrada repetindo o padrão "conforme o Senhor ordenara".',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: a obediência fiel ao modelo celeste estrutura toda a construção.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que Bezalel fez com o bronze dos espelhos das mulheres que serviam à porta da tenda (Êxodo 38:8)?',
+      opcoes: [
+        'Fez a bacia de bronze e o seu pedestal',
+        'Revestiu as tábuas da lei',
+        'Forjou as trombetas de prata',
+        'Construiu os ganchos do véu'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 38:8 registra a destinação específica do bronze dos espelhos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o sentido das duas pedras de ônix nos ombros do éfode (Êxodo 39:6–7)?',
+      opcoes: [
+        'Servir de memorial perpétuo pelos filhos de Israel diante do Senhor',
+        'Indicar a direção do vento no deserto',
+        'Marcar o peso do ouro arrecadado',
+        'Substituir o selo real do faraó'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 39:7 reforça a ideia de memorial diante de Deus.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'O que Moisés fez ao inspecionar toda a obra concluída em Êxodo 39:43?',
+      opcoes: [
+        'Viu que tudo estava feito conforme o Senhor ordenara e abençoou o povo',
+        'Mandou desmontar o pátio para ampliar o altar',
+        'Transferiu a fiscalização aos chefes midianitas',
+        'Adiou a consagração por sete anos'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 39:43 ecoa a conclusão da criação em Gênesis com a bênção de Moisés.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em qual data foi armado o tabernáculo segundo Êxodo 40:2 e 40:17?',
+      opcoes: [
+        'No primeiro dia do primeiro mês do segundo ano',
+        'No décimo quarto dia do terceiro mês',
+        'No último dia do décimo segundo mês',
+        'No primeiro dia do sétimo mês do primeiro ano'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:17 marca o início do segundo ano com o tabernáculo erguido.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi a sequência de colocação dos utensílios na montagem do tabernáculo (Êxodo 40)?',
+      opcoes: [
+        'Arca com o véu, mesa e candelabro, altar do incenso, altar do holocausto e pia',
+        'Pia, altar do incenso, arca e cortinas externas',
+        'Candelabro, arca sem véu e tenda de reunião',
+        'Apenas a arca e o altar do holocausto'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:18–33 detalha a montagem ordenada de dentro para fora e no átrio.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Moisés conseguiu entrar na tenda da congregação no momento em que a glória a encheu.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Falso: Êxodo 40:35 diz que Moisés não podia entrar porque a nuvem e a glória enchiam o lugar.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como o fim de Êxodo prepara a transição para Levítico?',
+      opcoes: [
+        'A presença santa de Deus agora habita no meio do povo, exigindo leis de pureza, culto e expiação',
+        'Encerra a história de Israel sem novas orientações',
+        'Transfere o culto para fora do acampamento de forma definitiva',
+        'Substitui o sacerdócio levítico por profetas itinerantes'
+      ],
+      correta: 0,
+      feedbackErro: 'A habitação da glória em Êxodo 40 torna urgente a pedagogia ritual de Levítico.'
+    }
+  ],
+
+  29: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o eixo teológico que liga as pragas do Egito à Páscoa em Êxodo?',
+      opcoes: [
+        'Juízo sobre os deuses e o poder do Egito e redenção substitutiva para o povo da aliança',
+        'Simples fenômeno climático sem significado espiritual',
+        'Vitória militar alcançada apenas pela força de Israel',
+        'Pacto comercial entre faraó e Moisés'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo combina juízo histórico e redenção pactual.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Êxodo, qual é o papel da memória coletiva (Páscoa, pães asmos, primogênitos)?',
+      opcoes: [
+        'Transmitir às gerações futuras que o Senhor tirou Israel com mão forte',
+        'Preservar apenas registros fiscais do deserto',
+        'Substituir a confiança presente em Deus',
+        'Limitar a fé aos que viveram no Egito'
+      ],
+      correta: 0,
+      feedbackErro: 'A liturgia em Êxodo educa os filhos sobre a fidelidade de Deus.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o endurecimento do coração de faraó em Êxodo anula por completo a responsabilidade humana dele.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Falso: o texto alterna o endurecimento do próprio faraó e a ação soberana de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual relação existe entre o Monte Sinai (Êxodo 19–24) e a libertação do Egito (Êxodo 1–15)?',
+      opcoes: [
+        'A redenção vem primeiro; a lei e a aliança moldam como o povo resgatado deve viver',
+        'A obediência perfeita à lei foi exigida antes de qualquer livramento',
+        'O Sinai anulou as promessas feitas aos patriarcas',
+        'A aliança era opcional para quem quisesse entrar em Canaã'
+      ],
+      correta: 0,
+      feedbackErro: 'A graça da libertação precede os mandamentos da aliança.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que o episódio do bezerro de ouro ensina sobre a idolatria mesmo dentro do povo de Deus?',
+      opcoes: [
+        'Pode surgir sob linguagem religiosa familiar quando se busca controle visível em vez de esperar em Deus',
+        'Só ocorre quando o povo abandona totalmente o nome de Deus',
+        'É inofensiva se houver intenção de celebrar uma festa',
+        'Fica restrita aos estrangeiros fora do arraial'
+      ],
+      correta: 0,
+      feedbackErro: 'Arão até proclamou "festa ao Senhor" diante do bezerro (Êxodo 32:5).'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual figura de liderança se destaca na mediação de Êxodo entre Deus e Israel?',
+      opcoes: [
+        'Moisés, intercedendo pelo povo e transmitindo a palavra e as instruções da aliança',
+        'Faraó, como sumo sacerdote do deserto',
+        'Balão, como profeta do Sinai',
+        'Abimeleque, como juiz das doze tribos'
+      ],
+      correta: 0,
+      feedbackErro: 'Moisés atua como profeta, legislador e intercessor ao longo de Êxodo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como o tabernáculo antecipa temas centrais do restante da Escritura?',
+      opcoes: [
+        'Aponta para a presença de Deus habitando entre seu povo, a mediação e a santidade',
+        'Ensina que Deus só pode ser adorado em tendas móveis para sempre',
+        'Elimina a necessidade de sacrifício e perdão',
+        'Substitui a palavra de Deus por amuletos'
+      ],
+      correta: 0,
+      feedbackErro: 'O tabernáculo estabelece o vocabulário teológico de habitação e mediação.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual contraste marca o início e o fim do livro de Êxodo?',
+      opcoes: [
+        'Começa com opressão, morte e exílio no Egito; termina com redenção e a glória de Deus habitando no santuário',
+        'Começa com paz em Jerusalém; termina com o cativeiro babilônico',
+        'Começa com o dilúvio; termina com a torre de Babel',
+        'Começa com a divisão do reino; termina com o retorno de Esdras'
+      ],
+      correta: 0,
+      feedbackErro: 'O arco de Êxodo vai da servidão mortal à comunhão preservada.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: com os dias 17 a 29 preenchidos com 10 questões cada, o catálogo de Êxodo cobre toda a janela prevista.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: todos os blocos de 17 a 29 seguem o mesmo esquema esperado por finishQuiz().'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o próximo passo técnico após colar os dias 26 a 29 em 02_exodo.js?',
+      opcoes: [
+        'Fazer commit, subir a versão da cache em sw.js, aguardar o deploy e testar com Ctrl + Shift + R',
+        'Remover o script 02_exodo.js do index.html',
+        'Apagar a chave 17 para economizar memória',
+        'Alterar finishQuiz() para dividir por 2'
+      ],
+      correta: 0,
+      feedbackErro: 'Atualizar o sw.js e forçar o recarregamento garante que o Cloudflare Pages sirva o ficheiro novo.'
+    }
   ]
 };
