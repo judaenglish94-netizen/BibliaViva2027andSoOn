@@ -17,6 +17,7 @@ const state = {
 };
 
 let adminCache = { users: [], progress: [] };
+let pendingDeleteUser = null;
 
 // ===== UTILITÁRIOS =====
 const $ = (id) => document.getElementById(id);
@@ -471,6 +472,41 @@ $('admin-tab-users').onclick = () => switchAdminTab('users');
 $('admin-tab-reports').onclick = () => switchAdminTab('reports');
 $('btn-admin-back').onclick = () => showPanel('home');
 
+function openDeleteUserModal(userId, label) {
+  pendingDeleteUser = { id: userId, label };
+  $('del-user-name').textContent = `@${label}`;
+  $('del-user-error').classList.add('hidden');
+  $('modal-delete-user').classList.remove('hidden');
+}
+
+$('btn-confirm-delete').onclick = async () => {
+  if (!pendingDeleteUser) return;
+  const btn = $('btn-confirm-delete');
+  const errBox = $('del-user-error');
+
+  btn.disabled = true;
+  btn.textContent = 'Excluindo...';
+  errBox.classList.add('hidden');
+
+  const { error } = await sb.rpc('admin_delete_user', {
+    target_user_id: pendingDeleteUser.id
+  });
+
+  btn.disabled = false;
+  btn.textContent = 'Excluir';
+
+  if (error) {
+    errBox.textContent = error.message || 'Erro ao excluir usuário.';
+    errBox.classList.remove('hidden');
+    return;
+  }
+
+  pendingDeleteUser = null;
+  closeModal('modal-delete-user');
+  await renderAdmin();
+  openNotice('Usuário excluído', 'A conta e o progresso foram removidos com sucesso.');
+};
+
 function calcPeriodAvg(rows, daysBack) {
   const now = new Date();
   const limit = new Date(now.getTime() - daysBack * 86400000);
@@ -556,6 +592,7 @@ async function renderAdmin() {
     const label = (u.email || u.id).split('@')[0];
     const doneCount = adminCache.progress.filter((p) => p.user_id === u.id).length;
     const created = u.created_at ? new Date(u.created_at).toLocaleDateString('pt-BR') : '';
+    const isSelf = state.user && u.id === state.user.id;
 
     // Opção no select de relatórios
     const opt = document.createElement('option');
@@ -572,14 +609,19 @@ async function renderAdmin() {
         <small>${u.role} · ${doneCount} dias · criado em ${created}</small>
       </div>
       <div class="admin-user-actions">
-        <button type="button" class="mini-btn">Relatório</button>
+        <button type="button" class="mini-btn btn-rep-user">Relatório</button>
+        ${!isSelf ? '<button type="button" class="mini-btn btn-del-user" style="border-color: rgba(234,57,67,0.55); color: #ff8a90; background: rgba(234,57,67,0.12);">Excluir</button>' : ''}
       </div>
     `;
-    row.querySelector('.mini-btn').onclick = () => {
+    row.querySelector('.btn-rep-user').onclick = () => {
       switchAdminTab('reports');
       select.value = u.id;
       renderAdminIndividual(u.id);
     };
+    const delBtn = row.querySelector('.btn-del-user');
+    if (delBtn) {
+      delBtn.onclick = () => openDeleteUserModal(u.id, label);
+    }
     list.appendChild(row);
   });
 
