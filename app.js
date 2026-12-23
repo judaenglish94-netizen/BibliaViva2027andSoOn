@@ -3,8 +3,8 @@ const SUPABASE_URL = 'https://rhfjbsjdyhqynhqvfpyu.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_2-UtbBEP8o210WKQFxuDaQ_CN06UOhf';
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// Data de início do plano (Dia 1) — ajuste se desejar
-const PLAN_START = new Date(2026, 11, 24); // 24/12/2026
+// Data de início do plano (Dia 1) — 01/01/2027
+const PLAN_START = new Date(2027, 0, 1);
 
 const state = {
   mode: 'login',
@@ -27,6 +27,12 @@ const dayForDate = (dateObj) => {
   const a = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), PLAN_START.getDate());
   const b = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate());
   return Math.floor((b - a) / 86400000) + 1;
+};
+const daysUntilStart = () => {
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const start = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), PLAN_START.getDate());
+  return Math.ceil((start - today) / 86400000);
 };
 const fmtDate = (d) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
 const todayDay = () => Math.min(365, Math.max(1, dayForDate(new Date())));
@@ -85,6 +91,22 @@ document.querySelectorAll('.modal-backdrop').forEach((el) => {
     if (e.target === el) el.classList.add('hidden');
   });
 });
+
+// ===== OLHO DA SENHA (MOSTRA APENAS ENQUANTO PRESSIONA) =====
+const passInput = $('auth-pass');
+const eyeBtn = $('btn-toggle-pass');
+if (passInput && eyeBtn) {
+  const showPass = () => { passInput.type = 'text'; };
+  const hidePass = () => { passInput.type = 'password'; };
+
+  eyeBtn.addEventListener('pointerdown', (e) => {
+    e.preventDefault();
+    showPass();
+  });
+  eyeBtn.addEventListener('pointerup', hidePass);
+  eyeBtn.addEventListener('pointerleave', hidePass);
+  eyeBtn.addEventListener('pointercancel', hidePass);
+}
 
 // ===== NAVEGAÇÃO =====
 function showPanel(name) {
@@ -227,9 +249,19 @@ $('cal-next').onclick = () => { state.calMonth.setMonth(state.calMonth.getMonth(
 
 function renderSelectedDay() {
   const day = state.selectedDay;
-  $('selected-day-pill').textContent = `Dia ${day} de 365`;
+  const remaining = daysUntilStart();
+
+  if (remaining > 0) {
+    $('selected-day-pill').textContent = `Começa em ${remaining} ${remaining === 1 ? 'dia' : 'dias'}`;
+  } else {
+    $('selected-day-pill').textContent = `Dia ${day} de 365`;
+  }
+
   $('selected-day-title').textContent = getPlanItem(day);
-  $('selected-day-date').textContent = fmtDate(dateForDay(day));
+  $('selected-day-date').textContent =
+    remaining > 0
+      ? `Início oficial: ${fmtDate(PLAN_START)} (Dia ${day} — ${fmtDate(dateForDay(day))})`
+      : fmtDate(dateForDay(day));
 
   const prog = state.progress[day];
   $('stat-score').textContent = prog ? `${prog.nota}/10` : '—';
