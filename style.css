@@ -76,3 +76,15 @@
 .mini-btn:hover {
   background: rgba(245, 196, 81, 0.22);
 }
+
+/* LINHA DA PILL + BOTÃO DEFINIR INÍCIO */
+.pill-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.pill-row .pill {
+  margin-bottom: 0;
+}
