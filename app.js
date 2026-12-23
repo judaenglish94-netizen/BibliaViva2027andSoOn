@@ -16,6 +16,8 @@ const state = {
   quiz: { day: 1, questions: [], index: 0, score: 0, lastCorrectIdx: -1 }
 };
 
+let adminCache = { users: [], progress: [] };
+
 // ===== UTILITÁRIOS =====
 const $ = (id) => document.getElementById(id);
 const dateForDay = (day) => {
@@ -268,7 +270,12 @@ function renderSelectedDay() {
   $('stat-done').textContent = `${Object.keys(state.progress).length}/365`;
 
   const qs = getQuestionsForDay(day);
-  $('btn-start-quiz').disabled = !qs;
+  const isAdmin = state.profile && state.profile.role === 'admin';
+  const canStart = !!qs && (remaining <= 0 || isAdmin);
+  $('btn-start-quiz').disabled = !canStart;
+  $('btn-start-quiz').textContent = (remaining > 0 && isAdmin)
+    ? 'Testar Quiz (Modo Admin)'
+    : 'Iniciar Quiz do Dia';
   $('quiz-unavailable').classList.toggle('hidden', !!qs);
 }
 
@@ -341,6 +348,14 @@ $('btn-quiz-next').onclick = async () => {
 
 async function finishQuiz() {
   const { day, score } = state.quiz;
+
+  if (daysUntilStart() > 0) {
+    $('result-score').textContent = `${score} / ${state.quiz.questions.length}`;
+    $('result-best').textContent = 'Modo teste: esta tentativa não foi salva no banco.';
+    showPanel('result');
+    return;
+  }
+
   const existing = state.progress[day];
   const bestNota = existing ? Math.max(existing.nota, score) : score;
   const status = day < todayDay() ? 'recuperado' : 'concluido';
@@ -365,7 +380,7 @@ async function finishQuiz() {
 $('btn-result-retry').onclick = () => startQuiz(state.quiz.day);
 $('btn-result-home').onclick = () => showPanel('home');
 
-// ===== RELATÓRIO E ADMIN =====
+// ===== RELATÓRIO =====
 function renderReport() {
   const values = Object.values(state.progress);
   const green = values.filter((v) => v.status === 'concluido').length;
@@ -394,17 +409,132 @@ function renderReport() {
   });
 }
 
+// ===== PAINEL ADMIN =====
+function switchAdminTab(tab) {
+  const isUsers = tab === 'users';
+  $('admin-tab-users').classList.toggle('active', isUsers);
+  $('admin-tab-reports').classList.toggle('active', !isUsers);
+  $('admin-pane-users').classList.toggle('hidden', !isUsers);
+  $('admin-pane-reports').classList.toggle('hidden', isUsers);
+}
+
+$('admin-tab-users').onclick = () => switchAdminTab('users');
+$('admin-tab-reports').onclick = () => switchAdminTab('reports');
+$('btn-admin-back').onclick = () => showPanel('home');
+
+function calcPeriodAvg(rows, daysBack) {
+  const now = new Date();
+  const limit = new Date(now.getTime() - daysBack * 86400000);
+  const filtered = rows.filter((r) => r.data_conclusao && new Date(r.data_conclusao) >= limit);
+  if (!filtered.length) return '0.0';
+  const sum = filtered.reduce((acc, r) => acc + Number(r.nota || 0), 0);
+  return (sum / filtered.length).toFixed(1);
+}
+
+function renderAdminIndividual(userId) {
+  const box = $('admin-individual-box');
+  if (!userId) {
+    box.classList.add('hidden');
+    return;
+  }
+  const rows = adminCache.progress
+    .filter((p) => p.user_id === userId)
+    .sort((a, b) => b.dia - a.dia);
+
+  const green = rows.filter((r) => r.status === 'concluido').length;
+  const yellow = rows.filter((r) => r.status === 'recuperado').length;
+  const avg = rows.length
+    ? (rows.reduce((s, r) => s + Number(r.nota || 0), 0) / rows.length).toFixed(1)
+    : '0.0';
+
+  $('adm-ind-done').textContent = rows.length;
+  $('adm-ind-avg').textContent = avg;
+  $('adm-ind-green').textContent = green;
+  $('adm-ind-yellow').textContent = yellow;
+
+  const list = $('admin-ind-list');
+  list.innerHTML = '';
+  if (!rows.length) {
+    list.innerHTML = '<div class="muted small">Nenhum quiz concluído por este usuário ainda.</div>';
+  } else {
+    rows.forEach((v) => {
+      const row = document.createElement('div');
+      row.className = 'rep-item';
+      const dot = v.status === 'recuperado' ? '🟡' : '🟢';
+      row.innerHTML = `<span>${dot} Dia ${v.dia} — ${getPlanItem(v.dia)}</span><strong>${v.nota}/10</strong>`;
+      list.appendChild(row);
+    });
+  }
+  box.classList.remove('hidden');
+}
+
+$('admin-user-select').onchange = (e) => renderAdminIndividual(e.target.value);
+
 async function renderAdmin() {
+  switchAdminTab('users');
   const list = $('admin-list');
   list.innerHTML = '<div class="muted small">Carregando...</div>';
-  const { data } = await sb.from('profiles').select('id, username, role');
+
+  const [{ data: users, error: uErr }, { data: progress }] = await Promise.all([
+    sb.rpc('admin_list_users'),
+    sb.from('progresso_usuario').select('user_id, dia, nota, status, data_conclusao')
+  ]);
+
+  if (uErr) {
+    list.innerHTML = `<div class="msg-error">Erro ao carregar usuários: ${uErr.message}</div>`;
+    return;
+  }
+
+  adminCache.users = users || [];
+  adminCache.progress = progress || [];
+
+  // KPIs
+  $('adm-total-users').textContent = adminCache.users.length;
+  $('adm-total-done').textContent = adminCache.progress.length;
+
+  // Médias gerais (7, 30, 180 e 365 dias)
+  $('adm-avg-week').textContent = calcPeriodAvg(adminCache.progress, 7);
+  $('adm-avg-month').textContent = calcPeriodAvg(adminCache.progress, 30);
+  $('adm-avg-sem').textContent = calcPeriodAvg(adminCache.progress, 180);
+  $('adm-avg-year').textContent = calcPeriodAvg(adminCache.progress, 365);
+
+  // Lista de usuários
   list.innerHTML = '';
-  (data || []).forEach((u) => {
+  const select = $('admin-user-select');
+  select.innerHTML = '<option value="">Selecione um usuário...</option>';
+
+  adminCache.users.forEach((u) => {
+    const label = (u.email || u.id).split('@')[0];
+    const doneCount = adminCache.progress.filter((p) => p.user_id === u.id).length;
+    const created = u.created_at ? new Date(u.created_at).toLocaleDateString('pt-BR') : '';
+
+    // Opção no select de relatórios
+    const opt = document.createElement('option');
+    opt.value = u.id;
+    opt.textContent = `@${label} (${doneCount} dias)`;
+    select.appendChild(opt);
+
+    // Card na aba Usuários
     const row = document.createElement('div');
-    row.className = 'rep-item';
-    row.innerHTML = `<span>${u.username || u.id}</span><strong>${u.role || 'user'}</strong>`;
+    row.className = 'admin-user-item';
+    row.innerHTML = `
+      <div class="admin-user-meta">
+        <strong>@${label}</strong>
+        <small>${u.role} · ${doneCount} dias · criado em ${created}</small>
+      </div>
+      <div class="admin-user-actions">
+        <button type="button" class="mini-btn">Relatório</button>
+      </div>
+    `;
+    row.querySelector('.mini-btn').onclick = () => {
+      switchAdminTab('reports');
+      select.value = u.id;
+      renderAdminIndividual(u.id);
+    };
     list.appendChild(row);
   });
+
+  renderAdminIndividual(select.value);
 }
 
 document.querySelectorAll('.nav-btn').forEach((b) => {
