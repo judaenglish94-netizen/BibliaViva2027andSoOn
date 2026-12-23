@@ -18,6 +18,7 @@ const state = {
 
 let adminCache = { users: [], progress: [] };
 let pendingDeleteUser = null;
+let PLAN_CACHE_365 = null;
 
 // ===== UTILITÁRIOS =====
 const $ = (id) => document.getElementById(id);
@@ -40,6 +41,57 @@ const daysUntilStart = () => {
 const fmtDate = (d) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' });
 const todayDay = () => Math.min(365, Math.max(1, dayForDate(new Date())));
 
+function buildReadingPlan365() {
+  if (PLAN_CACHE_365) return PLAN_CACHE_365;
+  if (!Array.isArray(window.LIVROS_BIBLIA) || !window.LIVROS_BIBLIA.length) return null;
+
+  const chapters = [];
+  for (const book of window.LIVROS_BIBLIA) {
+    const caps = Number(book?.caps || 0);
+    if (!book?.nome || caps < 1) continue;
+    for (let c = 1; c <= caps; c++) {
+      chapters.push({ book: book.nome, cap: c });
+    }
+  }
+
+  const totalCaps = chapters.length;
+  if (!totalCaps) return null;
+
+  const plan = [];
+  let cursor = 0;
+
+  for (let day = 1; day <= 365; day++) {
+    const remainingDays = 365 - day + 1;
+    const remainingCaps = totalCaps - cursor;
+    if (remainingCaps <= 0) {
+      plan.push(`Leitura do Dia ${day}`);
+      continue;
+    }
+
+    const take = Math.max(1, Math.round(remainingCaps / remainingDays));
+    const slice = chapters.slice(cursor, cursor + take);
+    cursor += slice.length;
+
+    const groups = [];
+    for (const item of slice) {
+      const last = groups[groups.length - 1];
+      if (last && last.book === item.book && item.cap === last.end + 1) {
+        last.end = item.cap;
+      } else {
+        groups.push({ book: item.book, start: item.cap, end: item.cap });
+      }
+    }
+
+    const label = groups
+      .map((g) => (g.start === g.end ? `${g.book} ${g.start}` : `${g.book} ${g.start}–${g.end}`))
+      .join('; ');
+    plan.push(label);
+  }
+
+  PLAN_CACHE_365 = plan;
+  return plan;
+}
+
 function getPlanItem(day) {
   if (typeof PLANO_LEITURA !== 'undefined') {
     const item = PLANO_LEITURA[day - 1] || PLANO_LEITURA[day];
@@ -49,6 +101,12 @@ function getPlanItem(day) {
         : (item.titulo || item.referencia || item.capitulos || `Dia ${day}`);
     }
   }
+
+  const generated = buildReadingPlan365();
+  if (generated && generated[day - 1]) {
+    return generated[day - 1];
+  }
+
   return `Leitura do Dia ${day}`;
 }
 
