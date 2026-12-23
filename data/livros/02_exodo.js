@@ -1035,4 +1035,3 @@ window.QUIZ_LIVROS['02_exodo'] = {
     }
   ]
 };
-};
