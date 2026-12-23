@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#000000" />
   <title>Bíblia Viva</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" href="bibliaicon.png" />
@@ -36,7 +36,10 @@
           </div>
 
           <label class="field-label" for="auth-pass">Senha</label>
-          <input id="auth-pass" type="password" placeholder="Mínimo 6 caracteres" required minlength="6" />
+          <div class="input-suffix">
+            <input id="auth-pass" type="password" placeholder="Mínimo 6 caracteres" required minlength="6" />
+            <button id="btn-toggle-pass" class="eye-btn" type="button" aria-label="Segurar para ver senha" title="Segure para ver a senha">👁️</button>
+          </div>
 
           <div id="auth-error" class="msg-error hidden"></div>
           <button id="auth-submit" class="btn-primary full" type="submit">Entrar</button>
