@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biblia-viva-v10';
+const CACHE_NAME = 'biblia-viva-v11';
 const ASSETS = [
   './',
   './index.html',
