@@ -3,8 +3,8 @@ const SUPABASE_URL = 'https://rhfjbsjdyhqynhqvfpyu.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_2-UtbBEP8o210WKQFxuDaQ_CN06UOhf';
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// Data de início do plano (Dia 1) — 01/01/2027
-const PLAN_START = new Date(2027, 0, 1);
+// Data de início do plano (Dia 1) — padrão 01/01/2027 (personalizável por usuário)
+let PLAN_START = new Date(2027, 0, 1);
 
 const state = {
   mode: 'login',
@@ -52,8 +52,13 @@ function getPlanItem(day) {
 }
 
 function getQuestionsForDay(day) {
-  if (typeof QUESTOES_GENESIS !== 'undefined' && QUESTOES_GENESIS[day]) {
-    return QUESTOES_GENESIS[day];
+  if (window.QUIZ_LIVROS) {
+    for (const bookKey of Object.keys(window.QUIZ_LIVROS)) {
+      const book = window.QUIZ_LIVROS[bookKey];
+      if (book && book[day]) {
+        return book[day];
+      }
+    }
   }
   return null;
 }
@@ -183,6 +188,16 @@ async function initSession(user) {
 
   const { data: prof } = await sb.from('profiles').select('*').eq('id', user.id).single();
   state.profile = prof || null;
+
+  if (prof && prof.data_inicio) {
+    const [y, m, d] = prof.data_inicio.split('-').map(Number);
+    PLAN_START = new Date(y, m - 1, d);
+    state.calMonth = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), 1);
+  } else {
+    PLAN_START = new Date(2027, 0, 1);
+    state.calMonth = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), 1);
+  }
+
   $('btn-admin-nav').classList.toggle('hidden', !(prof && prof.role === 'admin'));
 
   await loadProgress();
@@ -278,6 +293,40 @@ function renderSelectedDay() {
     : 'Iniciar Quiz do Dia';
   $('quiz-unavailable').classList.toggle('hidden', !!qs);
 }
+
+// ===== DEFINIR DATA DE INÍCIO DO PLANO =====
+$('btn-set-start').onclick = () => {
+  const y = PLAN_START.getFullYear();
+  const m = String(PLAN_START.getMonth() + 1).padStart(2, '0');
+  const d = String(PLAN_START.getDate()).padStart(2, '0');
+  $('input-start-date').value = `${y}-${m}-${d}`;
+  $('modal-start-date').classList.remove('hidden');
+};
+
+$('btn-save-start-date').onclick = async () => {
+  const val = $('input-start-date').value;
+  if (!val) return;
+  const { error } = await sb
+    .from('profiles')
+    .update({ data_inicio: val })
+    .eq('id', state.user.id);
+
+  if (error) {
+    openNotice('Erro ao salvar', error.message);
+    return;
+  }
+
+  const [y, m, d] = val.split('-').map(Number);
+  PLAN_START = new Date(y, m - 1, d);
+  if (state.profile) state.profile.data_inicio = val;
+  state.calMonth = new Date(PLAN_START.getFullYear(), PLAN_START.getMonth(), 1);
+  state.selectedDay = todayDay();
+
+  closeModal('modal-start-date');
+  renderCalendar();
+  renderSelectedDay();
+  openNotice('Data atualizada!', `Seu plano de 365 dias agora começa em ${fmtDate(PLAN_START)}.`);
+};
 
 // ===== QUIZ =====
 $('btn-start-quiz').onclick = () => startQuiz(state.selectedDay);
