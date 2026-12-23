@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Bíblia Viva</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="bibliaicon.png" />
+  <link rel="apple-touch-icon" href="bibliaicon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+
+    <!-- TELA: LOGIN / CADASTRO -->
+    <section id="view-auth" class="view active">
+      <div class="auth-card">
+        <img src="bibliaicon.png" alt="Bíblia Viva" class="auth-logo" />
+        <h1>Bíblia Viva</h1>
+        <p class="subtitle">Plano anual de leitura e quiz diário</p>
+
+        <div class="auth-tabs">
+          <button id="tab-login" class="tab-btn active" type="button">Entrar</button>
+          <button id="tab-signup" class="tab-btn" type="button">Criar conta</button>
+        </div>
+
+        <form id="auth-form" autocomplete="off">
+          <label class="field-label" for="auth-user">Nome de usuário</label>
+          <div class="input-suffix">
+            <input id="auth-user" type="text" placeholder="ex: joao" required minlength="3" />
+            <span class="suffix">@biblia.com</span>
+          </div>
+
+          <label class="field-label" for="auth-pass">Senha</label>
+          <input id="auth-pass" type="password" placeholder="Mínimo 6 caracteres" required minlength="6" />
+
+          <div id="auth-error" class="msg-error hidden"></div>
+          <button id="auth-submit" class="btn-primary full" type="submit">Entrar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- SHELL PRINCIPAL (SPA) -->
+    <div id="main-shell" class="main-shell hidden">
+      <header class="topbar">
+        <div class="brand">
+          <img src="bibliaicon.png" alt="" class="brand-icon" />
+          <div>
+            <strong>Bíblia Viva</strong>
+            <span id="header-user" class="brand-sub"></span>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-admin-nav" class="icon-btn hidden" title="Painel Admin" type="button">⚙️</button>
+          <button id="btn-logout" class="icon-btn" title="Sair" type="button">🚪</button>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <!-- HOME / CALENDÁRIO -->
+        <section id="view-home" class="panel active">
+          <div class="home-grid">
+            <div class="card calendar-card">
+              <div class="cal-header">
+                <button id="cal-prev" class="cal-nav" type="button">‹</button>
+                <span id="cal-title">Dezembro 2026</span>
+                <button id="cal-next" class="cal-nav" type="button">›</button>
+              </div>
+              <div class="cal-weekdays">
+                <span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span>
+              </div>
+              <div id="cal-days" class="cal-days"></div>
+              <div class="legend">
+                <span><i class="dot green"></i> No prazo</span>
+                <span><i class="dot yellow"></i> Recuperado</span>
+                <span><i class="dot red"></i> Atrasado</span>
+              </div>
+            </div>
+
+            <div class="card today-card">
+              <div class="pill" id="selected-day-pill">Dia 1</div>
+              <h2 id="selected-day-title">Gênesis 1–3</h2>
+              <p id="selected-day-date" class="muted"></p>
+              <div class="stat-row">
+                <div class="stat-box">
+                  <span class="stat-num" id="stat-score">—</span>
+                  <span class="stat-lbl">Melhor nota</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-num" id="stat-done">0/365</span>
+                  <span class="stat-lbl">Dias lidos</span>
+                </div>
+              </div>
+              <button id="btn-start-quiz" class="btn-primary full" type="button">Iniciar Quiz do Dia</button>
+              <p id="quiz-unavailable" class="muted small hidden">As questões deste dia ainda estão sendo adicionadas.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section id="view-quiz" class="panel">
+          <div class="card quiz-card">
+            <div class="quiz-top">
+              <button id="btn-quiz-exit" class="link-btn" type="button">← Voltar</button>
+              <span id="quiz-progress">1 / 10</span>
+              <span id="quiz-tag" class="tag">Central</span>
+            </div>
+            <div class="progress-bar"><div id="quiz-bar-fill"></div></div>
+            <h2 id="quiz-question" class="quiz-question"></h2>
+            <div id="quiz-options" class="quiz-options"></div>
+            <div id="quiz-feedback" class="feedback-box hidden"></div>
+            <button id="btn-quiz-next" class="btn-primary full hidden" type="button">Próxima</button>
+          </div>
+        </section>
+
+        <!-- RESULTADO DO QUIZ -->
+        <section id="view-result" class="panel">
+          <div class="card result-card">
+            <div class="result-badge" id="result-badge">🎉</div>
+            <h2 id="result-title">Quiz concluído!</h2>
+            <div class="result-score" id="result-score">0 / 10</div>
+            <p id="result-best" class="muted"></p>
+            <div class="result-actions">
+              <button id="btn-result-retry" class="btn-secondary" type="button">Tentar novamente</button>
+              <button id="btn-result-home" class="btn-primary" type="button">Voltar ao Calendário</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- RELATÓRIO -->
+        <section id="view-report" class="panel">
+          <div class="card report-card">
+            <h2>Meu Progresso</h2>
+            <div class="report-stats">
+              <div class="stat-box"><span class="stat-num" id="rep-green">0</span><span class="stat-lbl">🟢 No prazo</span></div>
+              <div class="stat-box"><span class="stat-num" id="rep-yellow">0</span><span class="stat-lbl">🟡 Recuperados</span></div>
+              <div class="stat-box"><span class="stat-num" id="rep-red">0</span><span class="stat-lbl">🔴 Atrasados</span></div>
+              <div class="stat-box"><span class="stat-num" id="rep-avg">0.0</span><span class="stat-lbl">Média</span></div>
+            </div>
+            <div class="progress-bar big"><div id="rep-bar-fill"></div></div>
+            <p id="rep-pct" class="muted small center">0% concluído (0 de 365 dias)</p>
+            <div id="rep-list" class="report-list"></div>
+          </div>
+        </section>
+
+        <!-- ADMIN -->
+        <section id="view-admin" class="panel">
+          <div class="card report-card">
+            <h2>Painel Administrativo</h2>
+            <p class="muted small">Resumo dos usuários registrados (restrito a admins via RLS).</p>
+            <div id="admin-list" class="report-list"></div>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav">
+        <button class="nav-btn active" data-view="home" type="button">📅<span>Hoje</span></button>
+        <button class="nav-btn" data-view="report" type="button">📊<span>Relatório</span></button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- DADOS DO PLANO E DOS LIVROS -->
+  <script src="data/plano.js"></script>
+  <script src="data/livros/01_genesis.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
