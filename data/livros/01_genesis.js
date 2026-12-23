@@ -1074,4 +1074,519 @@ window.QUIZ_LIVROS['01_genesis'] = {
       feedbackErro: 'Segundo Gênesis 35.28, Isaque viveu 180 anos.'
     }
   ]
+  ,
+  // DIA 12: Gênesis 36, 37, 38 e 39 (Dia com 4 capítulos!)
+  12: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Por que os irmãos de José passaram a odiá-lo e a ter inveja dele em Gênesis 37?',
+      opcoes: [
+        'Porque Jacó o amava mais (deu-lhe uma túnica especial) e por causa dos seus sonhos',
+        'Porque José roubou o dinheiro de Rúben',
+        'Porque José se recusou a cuidar das ovelhas',
+        'Porque José fugiu para o Egito'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 37.3-11, Jacó mostrou preferência por José dando-lhe uma túnica especial, e José contou sonhos em que os irmãos se curvavam diante dele, gerando inveja e ódio.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que os irmãos de José fizeram com ele depois que o tiraram do poço (cisterna)?',
+      opcoes: [
+        'O levaram de volta para Jacó',
+        'O venderam como escravo a uma caravana de ismaelitas/midianitas',
+        'O deixaram preso numa caverna em Hebrom',
+        'O entregaram ao rei de Sodoma'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 37.28, por sugestão de Judá, os irmãos venderam José por vinte moedas de prata a comerciantes que iam para o Egito.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Os irmãos enganaram Jacó molhando a túnica de José em sangue de bode para fazê-lo acreditar que um animal selvagem o havia matado.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 37.31-33, eles rasgaram e sujaram a túnica com sangue de cabrito, e Jacó chorou muito achando que José morrera.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quem comprou José como escravo no Egito no capítulo 39?',
+      opcoes: ['O próprio faraó', 'Potifar, oficial do faraó e chefe da guarda', 'O chefe dos padeiros', 'O sacerdote de Om'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 39.1, Potifar, oficial do faraó e capitão da guarda, comprou José dos ismaelitas.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Como José reagiu quando a mulher de Potifar tentou seduzi-lo repetidas vezes?',
+      opcoes: [
+        'Cedeu uma vez e depois pediu perdão',
+        'Recusou firmemente, dizendo que não podia pecar contra Deus, e fugiu',
+        'Contou tudo imediatamente ao faraó',
+        'Pediu dinheiro para guardar segredo'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 39.9-12, José recusou dizendo: "Como eu poderia cometer um pecado tão grande contra Deus?" e, quando ela o segurou pela capa, fugiu deixando a roupa na mão dela.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que aconteceu com José após a falsa acusação da mulher de Potifar?',
+      opcoes: [
+        'Ele foi expulso de volta para Canaã',
+        'Ele foi jogado na prisão, onde Deus continuou com ele e o fez prosperar',
+        'Ele foi libertado no mesmo dia',
+        'Ele foi condenado à morte imediatamente'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 39.20-23, Potifar mandou prender José, mas o Senhor estava com ele e fez o carcereiro confiar toda a prisão aos cuidados de José.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Em Gênesis 38, Tamar enganou seu sogro Judá disfarçando-se de prostituta para exigir o cumprimento do dever familiar.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 38.14-26, Judá acabou reconhecendo que Tamar fora mais justa do que ele, pois ele não cumprira a promessa de dar-lhe o filho mais novo em casamento.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual ancestral de Jacó teve seus descendentes registrados em Gênesis 36 (dando origem ao povo de Edom)?',
+      opcoes: ['Ismael', 'Esaú', 'Ló', 'Labão'],
+      correta: 1,
+      feedbackErro: 'Gênesis 36 registra a descendência de Esaú, que também é chamado de Edom (Gênesis 36.1).'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Por quantas moedas de prata José foi vendido pelos irmãos?',
+      opcoes: ['10 moedas de prata', '20 moedas de prata', '30 moedas de prata', '50 moedas de prata'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 37.28, os irmãos venderam José aos ismaelitas por 20 moedas de prata.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Qual idade tinha José quando foi vendido pelos irmãos no início do capítulo 37?',
+      opcoes: ['12 anos', '15 anos', '17 anos', '21 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 37.2, José tinha 17 anos quando cuidava dos rebanhos com os irmãos.'
+    }
+  ],
+
+  // DIA 13: Gênesis 40, 41 e 42
+  13: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Na prisão (Gênesis 40), de quais dois funcionários do faraó José interpretou os sonhos?',
+      opcoes: [
+        'Do chefe dos copeiros e do chefe dos padeiros',
+        'Do chefe dos soldados e do tesoureiro',
+        'Do médico real e do escriba',
+        'Do jardineiro e do construtor'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 40.1-2, os dois prisioneiros eram o chefe dos copeiros e o chefe dos padeiros do rei do Egito.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Assim que saiu da prisão e voltou ao cargo, o chefe dos copeiros se lembrou imediatamente de José e falou dele ao faraó.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 40.23 e 41.1, o chefe dos copeiros se esqueceu completamente de José durante dois anos inteiros.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual era o significado dos sonhos do faraó com as vacas e as espigas em Gênesis 41?',
+      opcoes: [
+        'Sete anos de guerra seguidos por sete anos de paz',
+        'Sete anos de grande fartura no Egito seguidos por sete anos de fome severa',
+        'Que o rio Nilo iria secar para sempre',
+        'Que o Egito seria invadido em sete dias'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 41.29-31, Deus mostrou ao faraó que viriam sete anos de muita colheita e, logo depois, sete anos de fome tão forte que fariam esquecer a fartura.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual cargo o faraó deu a José depois de ouvir a interpretação e o plano de armazenamento?',
+      opcoes: [
+        'Governador de todo o Egito, abaixo apenas do próprio faraó',
+        'Chefe da cozinha do palácio',
+        'Comandante da fronteira de Canaã',
+        'Embaixador na Babilônia'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 41.40-44, o faraó entregou seu anel-selo a José e o colocou como governador sobre todo o Egito.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 42, por que os irmãos de José viajaram de Canaã até o Egito?',
+      opcoes: [
+        'Para procurar José',
+        'Para comprar alimentos (cereais), pois havia muita fome em Canaã',
+        'Para pedir asilo ao faraó',
+        'Para vender seus rebanhos'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 42.1-3, Jacó soube que havia mantimento no Egito e mandou os dez filhos mais velhos comprarem trigo para não morrerem de fome.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Quando os irmãos chegaram ao Egito em Gênesis 42, eles reconheceram imediatamente que o governador era José.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 42.8, José reconheceu os irmãos, mas eles não o reconheceram (ele vestia roupas egípcias e usava intérprete).'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual irmão José manteve preso no Egito como garantia até que trouxessem Benjamim?',
+      opcoes: ['Rúben', 'Simeão', 'Judá', 'Levi'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 42.24, José mandou amarrar Simeão na frente dos irmãos e o deixou preso enquanto os outros voltavam para buscar Benjamim.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Que surpresa os irmãos encontraram dentro dos sacos de mantimento ao voltarem para casa?',
+      opcoes: [
+        'O anel do faraó',
+        'O próprio dinheiro que tinham pagado pelos cereais',
+        'Uma carta de José revelando quem ele era',
+        'Roupas de linho'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 42.25-35, cada um encontrou seu dinheiro devolvido na boca do saco, o que deixou todos cheios de medo.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantos anos tinha José quando passou a governar o Egito diante do faraó?',
+      opcoes: ['20 anos', '25 anos', '30 anos', '40 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 41.46, José tinha exatamente 30 anos quando começou a servir ao faraó.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Como se chamavam os dois filhos de José nascidos no Egito antes da fome?',
+      opcoes: ['Efraim e Manassés', 'Gérson e Eliézer', 'Perez e Zerá', 'Nadabe e Abiú'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 41.51-52, o primogênito foi Manassés ("Deus me fez esquecer") e o segundo foi Efraim ("Deus me fez prosperar").'
+    }
+  ],
+
+  // DIA 14: Gênesis 43, 44 e 45
+  14: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 43, qual irmão se ofereceu como garantia pessoal para convencer Jacó a deixar Benjamim ir ao Egito?',
+      opcoes: ['Rúben', 'Judá', 'Simeão', 'Levi'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 43.8-9, Judá garantiu a segurança de Benjamim diante de Jacó, assumindo a culpa para sempre se não o trouxesse de volta.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'No banquete em Gênesis 43, qual foi a diferença na porção de comida servida a Benjamim em comparação aos outros irmãos?',
+      opcoes: [
+        'Ele recebeu cinco vezes mais',
+        'Ele recebeu a metade',
+        'Ele não recebeu sobremesa',
+        'Todos receberam exatamente a mesma porção'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 43.34, José mandou servir a Benjamim uma porção cinco vezes maior do que a dos outros irmãos.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Que objeto José mandou esconder secretamente no saco de Benjamim em Gênesis 44 para testar o coração dos irmãos?',
+      opcoes: ['Um colar de ouro', 'A sua taça de prata', 'Uma espada egípcia', 'Um pergaminho do faraó'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 44.2, José ordenou que seu administrador colocasse a sua taça de prata na boca do saco de Benjamim.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 44, qual atitude de Judá provou a José que os irmãos realmente haviam mudado?',
+      opcoes: [
+        'Judá ofereceu ficar como escravo no lugar de Benjamim para poupar a vida do pai',
+        'Judá pediu para vender Benjamim como escravo',
+        'Judá fugiu para o deserto',
+        'Judá acusou Simeão de ter roubado a taça'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 44.33, Judá implorou para ficar como escravo em vez de Benjamim, mostrando amor e arrependimento genuíno.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Ao se revelar aos irmãos em Gênesis 45, José pediu que todos os egípcios saíssem da sala e chorou tão alto que o palácio ouviu.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 45.1-2, José não se conteve, mandou todos saírem e chorou alto ao dizer: "Eu sou José!"'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Como José explicou aos irmãos o propósito de Deus por trás da venda dele para o Egito?',
+      opcoes: [
+        'Que eles deveriam pagar uma indenização em ouro',
+        'Que Deus o enviara adiante deles para preservar vidas durante a grande fome',
+        'Que o faraó o obrigara a perdoá-los',
+        'Que ele já tinha esquecido a terra de Canaã'
+      ],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 45.5-8, José consolou os irmãos dizendo: "Não fiquem tristes nem zangados consigo mesmos por terem me vendido, pois foi para salvar vidas que Deus me mandou adiante de vocês".'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que o faraó ofereceu à família de Jacó ao saber da chegada dos irmãos de José?',
+      opcoes: [
+        'Carros para buscar a família e o melhor da terra do Egito',
+        'Apenas comida para uma semana',
+        'Permissão para morar somente no deserto',
+        'Obrigação de trabalhar como escravos nas pirâmides'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 45.17-20, o faraó ficou contente e ordenou que levassem carros para trazer Jacó e toda a família, prometendo o melhor da terra.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Quando os irmãos contaram que José estava vivo, Jacó acreditou imediatamente sem desconfiar.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 45.26-27, Jacó ficou atônito e não acreditou a princípio; só se convenceu quando ouviu tudo e viu os carros enviados por José.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantos anos de fome ainda restavam quando José se revelou aos irmãos em Gênesis 45?',
+      opcoes: ['2 anos', '3 anos', '5 anos', '7 anos'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 45.6, já tinham passado 2 anos de fome e ainda faltavam 5 anos em que não haveria plantio nem colheita.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Quantas moedas de prata e roupas José deu de presente especialmente para Benjamim?',
+      opcoes: [
+        '100 moedas e 2 mudas de roupa',
+        '300 moedas de prata e 5 mudas de roupa',
+        '500 moedas e 10 mudas de roupa',
+        '50 moedas e 1 manto de ouro'
+      ],
+      correta: 1,
+      feedbackErro: 'Segundo Gênesis 45.22, José deu uma muda de roupa a cada irmão, mas a Benjamim deu 300 moedas de prata e 5 mudas de roupa.'
+    }
+  ],
+
+  // DIA 15: Gênesis 46, 47 e 48
+  15: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em qual região do Egito a família de Jacó se estabeleceu para viver com seus rebanhos?',
+      opcoes: ['Gósen', 'Tebas', 'Alexandria', 'Deserto do Sinai'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 46.28-34 e 47.6, a família de Jacó recebeu a fértil região de Gósen, própria para pastores de ovelhas.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Em Berseba, antes de descer para o Egito, Deus apareceu a Jacó numa visão noturna dizendo para não ter medo de ir.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 46.2-4, Deus garantiu a Jacó que desceria com ele ao Egito, o faria uma grande nação e o traria de volta.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Quantas pessoas da família de Jacó foram ao todo para o Egito, segundo o resumo de Gênesis 46?',
+      opcoes: ['12 pessoas', '40 pessoas', '70 pessoas', '120 pessoas'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 46.27, o total da família de Jacó que entrou no Egito foi de 70 pessoas.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual idade tinha Jacó quando foi apresentado ao faraó em Gênesis 47?',
+      opcoes: ['100 anos', '120 anos', '130 anos', '147 anos'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 47.9, Jacó disse ao faraó que tinha 130 anos de idade. (Ele morreu aos 147 anos.)'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'O que Jacó fez José jurar no final de Gênesis 47?',
+      opcoes: [
+        'Que o sepultaria em Canaã, junto aos seus antepassados, e não no Egito',
+        'Que construiria uma pirâmide para ele em Gósen',
+        'Que voltaria imediatamente com toda a família naquele mês',
+        'Que dividiria o ouro do faraó entre os irmãos'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 47.29-31, Jacó pediu que José jurasse não o enterrar no Egito, mas levá-lo para o túmulo da família em Canaã.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Ao abençoar os filhos de José (Manassés e Efraim) em Gênesis 48, o que Jacó fez de propósito?',
+      opcoes: [
+        'Cruzou os braços e pôs a mão direita sobre Efraim (o mais novo)',
+        'Abençoou apenas Manassés',
+        'Trocou os nomes dos dois meninos',
+        'Mandou José sair da tenda'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 48.14-19, mesmo com José tentando corrigi-lo, Jacó cruzou as mãos para dar a bênção principal (mão direita) ao mais novo, Efraim.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Durante os últimos anos da fome severa no Egito (Gênesis 47), o povo acabou entregando gado, terras e a si mesmos ao faraó em troca de comida.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 47.14-24, depois que o dinheiro acabou, José negociou o gado e as terras para o faraó, fixando depois a quinta parte (20%) da colheita como imposto.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Com que idade morreu Jacó no Egito?',
+      opcoes: ['130 anos', '147 anos', '175 anos', '180 anos'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 47.28, Jacó viveu 17 anos no Egito e morreu aos 147 anos.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Qual porcentagem das colheitas o povo egípcio passou a entregar ao faraó após a crise da fome em Gênesis 47?',
+      opcoes: ['10% (um décimo)', '20% (um quinto)', '50% (metade)', '75% (três quartos)'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 47.24, José estabeleceu que a quinta parte (20%) da colheita pertenceria ao faraó, e quatro quintos ficariam com o povo.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: De qual grupo o faraó proibiu José de comprar as terras durante a fome?',
+      opcoes: ['Dos pastores', 'Dos sacerdotes', 'Dos soldados', 'Dos ferreiros'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 47.22, apenas as terras dos sacerdotes não foram compradas por José, pois eles recebiam sustento direto do faraó.'
+    }
+  ],
+
+  // DIA 16: Gênesis 49 e 50 (Conclusão de Gênesis + Início de Êxodo 1 no Dia 16 pelo plano de 3 caps!)
+  16: [
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em Gênesis 49, antes de morrer, a qual filho Jacó prometeu que o cetro (autoridade real) nunca se afastaria?',
+      opcoes: ['Rúben', 'Judá', 'Simeão', 'Dã'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 49.10, Jacó abençoou Judá profetizando que o cetro real não sairia dele — promessa que aponta para o Rei Davi e para Jesus.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Em qual local Jacó foi sepultado por seus filhos em Gênesis 50?',
+      opcoes: [
+        'Na caverna de Macpela, em Canaã, onde estavam Abraão, Sara, Isaque, Rebeca e Lia',
+        'No palácio real de Gósen',
+        'Nas margens do rio Nilo',
+        'No monte Sinai'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 50.12-13, os filhos levaram o corpo de Jacó para Canaã e o sepultaram na caverna de Macpela, cumprindo seu juramento.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Por que os irmãos de José ficaram com medo depois da morte de Jacó em Gênesis 50?',
+      opcoes: [
+        'Porque acharam que agora José se vingaria de todo o mal que lhe fizeram',
+        'Porque o faraó mandou prendê-los',
+        'Porque faltou comida em Gósen',
+        'Porque perderam os documentos da terra'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 50.15, eles temeram que José estivesse guardando rancor e resolvesse se vingar depois que o pai morreu.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual frase marcante José disse aos irmãos em Gênesis 50.20 ao reafirmar seu perdão?',
+      opcoes: [
+        '"Vocês planejaram o mal contra mim, mas Deus tornou isso em bem para salvar muitas vidas."',
+        '"Vão embora do Egito e não voltem nunca mais."',
+        '"Eu perdoo, mas não quero mais vê-los."',
+        '"Apenas Benjamim pode ficar comigo."'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 50.20, José declarou com fé: "Vocês planejaram o mal contra mim, mas Deus transformou isso em bem, para fazer o que hoje se vê: salvar muitas vidas".'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: No final de Gênesis 50, José pediu que, quando Deus levasse o povo de volta para Canaã, levassem também os ossos dele.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Correto! Em Gênesis 50.25, José fez os filhos de Israel jurarem que levariam os seus ossos quando saíssem do Egito (o que se cumpriu em Êxodo).'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Com que idade morreu José no final do livro de Gênesis?',
+      opcoes: ['90 anos', '100 anos', '110 anos', '120 anos'],
+      correta: 2,
+      feedbackErro: 'Segundo Gênesis 50.22 e 50.26, José viveu 110 anos e foi embalsamado e colocado num caixão no Egito.'
+    },
+    {
+      tipo: 'central',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou Falso: Em Gênesis 49, Jacó elogiou Simeão e Levi pela violência cometida em Siquém.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 49.5-7, Jacó repreendeu duramente a crueldade e a ira violenta de Simeão e Levi.'
+    },
+    {
+      tipo: 'central',
+      format: 'mc',
+      pergunta: 'Qual animal Jacó usou como símbolo para descrever Judá em sua bênção em Gênesis 49?',
+      opcoes: ['Um leão', 'Uma águia', 'Um cavalo', 'Um urso'],
+      correta: 0,
+      feedbackErro: 'Em Gênesis 49.9, Jacó comparou Judá a um leão ("filhote de leão é Judá").'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Por quantos dias os egípcios choraram a morte de Jacó (além dos 40 dias de embalsamamento)?',
+      opcoes: ['7 dias', '30 dias', '70 dias', '100 dias'],
+      correta: 2,
+      feedbackErro: 'Em Gênesis 50.3, o embalsamamento durou 40 dias e o luto oficial dos egípcios por Jacó durou 70 dias.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'mc',
+      pergunta: 'Curiosidade: Em Gênesis 50.23, quantas gerações de descendentes de Efraim e Manassés José chegou a ver?',
+      opcoes: ['Apenas os filhos', 'Até a terceira geração (bisnetos)', 'Até a quinta geração', 'Nenhuma'],
+      correta: 1,
+      feedbackErro: 'Em Gênesis 50.23, José viveu para ver os filhos da terceira geração de Efraim e também os netos de Manassés.'
+    }
+  ]
 };
