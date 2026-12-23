@@ -175,9 +175,83 @@
         <!-- ADMIN -->
         <section id="view-admin" class="panel">
           <div class="card report-card">
-            <h2>Painel Administrativo</h2>
-            <p class="muted small">Resumo dos usuários registrados (restrito a admins via RLS).</p>
-            <div id="admin-list" class="report-list"></div>
+            <div class="admin-head">
+              <div>
+                <h2>Painel Administrativo</h2>
+                <p class="muted small">Acesso exclusivo para administradores.</p>
+              </div>
+              <button id="btn-admin-back" class="link-btn" type="button">← Voltar</button>
+            </div>
+
+            <div class="auth-tabs admin-tabs">
+              <button id="admin-tab-users" class="tab-btn active" type="button">Usuários</button>
+              <button id="admin-tab-reports" class="tab-btn" type="button">Relatórios</button>
+            </div>
+
+            <!-- ABA: USUÁRIOS -->
+            <div id="admin-pane-users" class="admin-pane">
+              <div class="stat-row admin-kpis">
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-total-users">0</span>
+                  <span class="stat-lbl">Usuários</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-total-done">0</span>
+                  <span class="stat-lbl">Quizzes feitos</span>
+                </div>
+              </div>
+              <div id="admin-list" class="report-list admin-scroll"></div>
+            </div>
+
+            <!-- ABA: RELATÓRIOS -->
+            <div id="admin-pane-reports" class="admin-pane hidden">
+              <h3 class="admin-subtitle">Médias Gerais</h3>
+              <div class="report-stats">
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-avg-week">0.0</span>
+                  <span class="stat-lbl">Semanal</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-avg-month">0.0</span>
+                  <span class="stat-lbl">Mensal</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-avg-sem">0.0</span>
+                  <span class="stat-lbl">Semestral</span>
+                </div>
+                <div class="stat-box">
+                  <span class="stat-num" id="adm-avg-year">0.0</span>
+                  <span class="stat-lbl">Anual</span>
+                </div>
+              </div>
+
+              <label class="field-label" for="admin-user-select">Relatório Individual</label>
+              <select id="admin-user-select" class="admin-select">
+                <option value="">Selecione um usuário...</option>
+              </select>
+
+              <div id="admin-individual-box" class="admin-individual hidden">
+                <div class="report-stats">
+                  <div class="stat-box">
+                    <span class="stat-num" id="adm-ind-done">0</span>
+                    <span class="stat-lbl">Dias lidos</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-num" id="adm-ind-avg">0.0</span>
+                    <span class="stat-lbl">Média</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-num" id="adm-ind-green">0</span>
+                    <span class="stat-lbl">🟢 No prazo</span>
+                  </div>
+                  <div class="stat-box">
+                    <span class="stat-num" id="adm-ind-yellow">0</span>
+                    <span class="stat-lbl">🟡 Recuperados</span>
+                  </div>
+                </div>
+                <div id="admin-ind-list" class="report-list"></div>
+              </div>
+            </div>
           </div>
         </section>
       </main>
