@@ -107,7 +107,10 @@
             </div>
 
             <div class="card today-card">
-              <div class="pill" id="selected-day-pill">Dia 1</div>
+              <div class="pill-row">
+                <div class="pill" id="selected-day-pill">Dia 1</div>
+                <button id="btn-set-start" class="mini-btn" type="button">Definir início</button>
+              </div>
               <h2 id="selected-day-title">Gênesis 1–3</h2>
               <p id="selected-day-date" class="muted"></p>
               <div class="stat-row">
@@ -282,6 +285,20 @@
       <h3 id="modal-notice-title">Aviso</h3>
       <p id="modal-notice-msg" class="muted"></p>
       <button class="btn-primary full" type="button" onclick="closeModal('modal-notice')">OK</button>
+    </div>
+  </div>
+
+  <!-- MODAL: DEFINIR DATA DE INÍCIO -->
+  <div id="modal-start-date" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-start-title">
+    <div class="modal-card">
+      <h3 id="modal-start-title">Definir início do plano</h3>
+      <p class="muted small">Os 365 dias do calendário serão contados a partir da data escolhida.</p>
+      <label class="field-label" for="input-start-date">Data de início</label>
+      <input id="input-start-date" type="date" />
+      <div class="result-actions">
+        <button class="btn-secondary" type="button" onclick="closeModal('modal-start-date')">Cancelar</button>
+        <button id="btn-save-start-date" class="btn-primary" type="button">Salvar</button>
+      </div>
     </div>
   </div>
 
