@@ -2,7 +2,7 @@ window.QUIZ_LIVROS = window.QUIZ_LIVROS || {};
 
 window.QUIZ_LIVROS['02_exodo'] = {
   // Substitui 15 pelo número do dia em que começa Êxodo no teu plano
-  15: [
+  17: [
     {
       tipo: 'central',
       pergunta: 'Por que o faraó passou a oprimir os israelitas no início de Êxodo?',
