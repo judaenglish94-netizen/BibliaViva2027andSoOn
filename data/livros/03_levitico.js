@@ -342,5 +342,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 10:16–20 mostra Arão explicando o luto que impediu comer a oferta, e Moisés aceitou.'
     }
+  ],
+  34: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 11, quais são os dois critérios básicos para que um animal terrestre seja considerado puro (próprio para alimentação)?',
+      opcoes: [
+        'Ter casco fendido (dividido em dois) e ruminar',
+        'Ter presas longas e viver em cavernas',
+        'Ser de porte pequeno e ter pelagem escura',
+        'Correr rápido e não ter chifres'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 11:3 estabelece os dois critérios: casco fendido e ruminação (por isso camelo, lebre e porco ficam fora).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual regra define os animais aquáticos puros em Levítico 11:9?',
+      opcoes: [
+        'Ter barbatanas e escamas',
+        'Ser de água doce apenas',
+        'Ter tamanho superior a um côvado',
+        'Não possuir espinhas internas'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 11:9–12 determina que criaturas das águas com barbatanas e escamas são puras.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o propósito teológico central das leis de pureza de Levítico 11–13 é resumido pelo chamado "Sejam santos, porque eu sou santo".',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 11:44–45 conecta a separação ritual à santidade de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que acontecia com um vaso de barro que caía dentro de um recipiente contaminado por um animal impuro (Levítico 11:33)?',
+      opcoes: [
+        'Tinha de ser quebrado, e tudo o que estivesse dentro dele ficava impuro',
+        'Bastava enxaguá-lo com água fria por um minuto',
+        'Era vendido fora do acampamento',
+        'Era levado ao altar para ser derretido'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 11:33 ordena quebrar o vaso de barro por ser poroso e reter contaminação.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 12, qual era a duração da purificação após o nascimento de um menino em comparação com o de uma menina?',
+      opcoes: [
+        '40 dias no total para menino (7 + 33) e 80 dias no total para menina (14 + 66)',
+        '7 dias para menino e 7 dias para menina',
+        '30 dias para menino e 15 dias para menina',
+        '100 dias para ambos, sem diferença'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 12:2–5 registra 40 dias para menino e 80 dias para menina.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: ao fim do período de purificação em Levítico 12, a mãe apresentava um holocausto e uma oferta pelo pecado.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 12:6–8 descreve essas ofertas (ou rolas/pombinhos em caso de poucos recursos).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o papel do sacerdote diante de manchas ou lesões na pele descritas em Levítico 13?',
+      opcoes: [
+        'Examinar e diagnosticar (puro, impuro ou em quarentena), não aplicar remédios médicos',
+        'Executar julgamentos criminais de propriedade',
+        'Substituir os chefes de tribo no censo',
+        'Declarar o fim do jejum anual'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 13 trata o sacerdote como avaliador da pureza comunitária e do isolamento preventivo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que o sacerdote fazia quando uma lesão na pele não tinha sinais conclusivos de lepra na primeira avaliação (Levítico 13:4–5)?',
+      opcoes: [
+        'Isolava (colocava em quarentena) a pessoa por sete dias para reavaliar',
+        'Expulsava-a definitivamente do deserto sem retorno',
+        'Aprovava-a como pura no mesmo instante',
+        'Queimava suas vestes antes do exame'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 13:4–5 mostra o isolamento de sete dias para observação e novo exame.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Como devia andar alguém declarado impuro por lepra em Levítico 13:45–46?',
+      opcoes: [
+        'Com vestes rasgadas, cabelos soltos, cobrindo o bigode e gritando "Impuro! Impuro!", habitando fora do arraial',
+        'Em silêncio absoluto dentro da tenda da congregação',
+        'Com manto sacerdotal no pátio do altar',
+        'Acompanhado por dois guardas dentro do mercado'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 13:45–46 descreve os sinais públicos de alerta e o afastamento temporário do acampamento.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 13:47–59, o que era feito com roupas ou tecidos que apresentavam mofo/mancha persistente após lavagem e reexame?',
+      opcoes: [
+        'Eram queimados no fogo para impedir a propagação',
+        'Eram tingidos de azul e devolvidos ao uso',
+        'Eram enterrados intactos sob o altar',
+        'Eram doados aos levitas fora do arraial'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 13:52 e 57 determinam queimar no fogo a peça contaminada que não se purificou.'
+    }
   ]
 };
