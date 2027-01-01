@@ -24,7 +24,7 @@ window.QUIZ_LIVROS['03_levitico'] = {
         'Só podia ser apresentado uma vez por década'
       ],
       correta: 0,
-      feedbackErro: 'No holocausto (orah/olah), toda a oferta subia em fumaça sobre o altar (Levítico 1:9, 13, 17).'
+      feedbackErro: 'No holocausto , toda a oferta subia em fumaça sobre o altar (Levítico 1:9, 13, 17).'
     },
     {
       tipo: 'curiosidade',
@@ -113,6 +113,120 @@ window.QUIZ_LIVROS['03_levitico'] = {
       ],
       correta: 0,
       feedbackErro: 'Os capítulos 1 a 3 formam a base das ofertas voluntárias de consagração, gratidão e comunhão.'
+    }
+  ],
+  32: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 4, qual era o foco principal da oferta pelo pecado (purificação)?',
+      opcoes: [
+        'Purificar culpas cometidas por ignorância ou inadvertência contra os mandamentos do Senhor',
+        'Agradecer pela colheita anual das uvas',
+        'Consagrar o altar pela primeira vez no deserto',
+        'Substituir o dízimo anual das tribos'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 4:2 trata de pecados involuntários/por ignorância que exigiam purificação.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que diferenciava o ritual de sangue da oferta pelo pecado quando o sacerdote ungido ou toda a congregação errava (Levítico 4)?',
+      opcoes: [
+        'Parte do sangue era aspergida diante do véu e passada nos chifres do altar do incenso',
+        'Nenhum sangue era levado para dentro da tenda',
+        'O sangue era derramado fora do acampamento, sem tocar o altar',
+        'Apenas a água da bacia era usada no lugar do sangue'
+      ],
+      correta: 0,
+      feedbackErro: 'Em Levítico 4:5–7 e 16–18, a culpa alcançava o santuário, exigindo aspersão diante do véu.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 5, quem não tivesse condições de oferecer um cordeiro ou cabrito podia apresentar rolas, pombinhos ou até flor de farinha.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 5:7–13 prevê escala gradual de recursos para a oferta pela culpa/pecado.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era a exigência adicional na oferta pela culpa (reparação) quando havia dano a bens sagrados ou ao próximo (Levítico 5–6)?',
+      opcoes: [
+        'Restituir o valor principal mais um quinto (20%) de acréscimo, além do carneiro',
+        'Apenas jejum de três dias sem devolução',
+        'Transferir a dívida para o sumo sacerdote',
+        'Queimar todos os utensílios da casa do ofertante'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 5:16 e 6:5 exigem restituição integral acrescida de um quinto (20%).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual ordem sobre o fogo do altar dos holocaustos aparece em Levítico 6:12–13?',
+      opcoes: [
+        'Que ele ardesse continuamente sobre o altar e não se apagasse',
+        'Que fosse apagado toda noite ao pôr do sol',
+        'Que fosse aceso apenas nos sábados',
+        'Que fosse transferido para fora do pátio toda semana'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 6:13 determina: "O fogo arderá continuamente sobre o altar; não se apagará."'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: na oferta de cereais apresentada pelo próprio sacerdote ungido, toda a porção devia ser consumida no altar.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 6:23 estabelece que a oferta do sacerdote seria totalmente queimada, sem porção para comer.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Onde deveria ser comida a carne da oferta pelo pecado pelos sacerdotes, segundo Levítico 6:26?',
+      opcoes: [
+        'Em lugar santo, no pátio da tenda da congregação',
+        'Dentro das casas das famílias vizinhas',
+        'No caminho para o monte Sinai',
+        'Em qualquer cidade fora de Israel'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 6:26 determina que a porção sacerdotal fosse comida em lugar santo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 7, qual era o prazo para comer a carne do sacrifício pacífico por voto ou oferta voluntária?',
+      opcoes: [
+        'No dia da oferta e no dia seguinte; o que sobrasse no terceiro dia seria queimado',
+        'Durante quarenta dias consecutivos',
+        'Apenas em até duas horas após o sacrifício',
+        'Sem limite de tempo, desde que salgada'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 7:16–17 fixa o limite de dois dias; sobras no terceiro dia eram queimadas.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Em Levítico 7:30–34, quais partes do sacrifício pacífico cabiam ao sacerdote como porção fixa?',
+      opcoes: [
+        'O peito movido e a coxa (espádua) alçada',
+        'Apenas a cabeça e os chifres',
+        'Somente a pele do animal',
+        'Metade do azeite do altar'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 7:30–34 associa o peito (oferta movida) e a coxa/espádua (oferta alçada) a Arão e seus filhos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o resumo prático da lei das ofertas em Levítico 7:37–38?',
+      opcoes: [
+        'Encerra as instruções do holocausto, cereais, pecado, culpa, consagração e pacífico dadas no Sinai',
+        'Substitui o tabernáculo por um templo fixo em Jerusalém',
+        'Cancela as restrições alimentares para o restante do deserto',
+        'Define apenas as escalas musicais dos levitas'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 7:37–38 funciona como fecho do manual de ofertas antes da consagração sacerdotal.'
     }
   ]
 };
