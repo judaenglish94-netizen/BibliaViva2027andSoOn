@@ -912,5 +912,120 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 24:22 afirma igualdade jurídica básica no acampamento.'
     }
+  ],
+  39: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 25, o que caracterizava o ano sabático (a cada sete anos) na terra de Israel?',
+      opcoes: [
+        'Descanso sabático para a terra, sem semear nem podar as vinhas',
+        'Abolição do sacerdócio de Arão e fechamento do tabernáculo',
+        'Aumento em dobro do tributo pago ao Egito',
+        'Mudança obrigatória de toda a população para fora de Canaã'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 25:2–7 ordena um ano de repouso para a terra, garantindo alimento do que nascesse espontaneamente.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'De quanto em quanto tempo era proclamado o Ano do Jubileu em Levítico 25?',
+      opcoes: [
+        'A cada cinquenta anos, após sete semanas de anos (7 × 7 + 1)',
+        'A cada três anos, após a colheita das uvas',
+        'A cada cem anos, no início do censo',
+        'Todo ano, logo após a Páscoa'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 25:8–10 estabelece o Jubileu no quinquagésimo ano, anunciado com o som do shofar no Dia da Expiação.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: no Ano do Jubileu, cada família voltava à sua propriedade hereditária e os israelitas empobrecidos que haviam se vendido recuperavam a liberdade.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 25:10 e 39–41 ligam o Jubileu à redenção, à justiça social e à soberania de Deus sobre a terra.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual princípio econômico orientava o valor de compra e venda de terras em Levítico 25:15–16?',
+      opcoes: [
+        'Calcular o preço conforme o número de colheitas restantes até o Jubileu',
+        'Cobrar um valor fixo imutável independente do tempo',
+        'Avaliar apenas o peso da prata sem considerar a produção',
+        'Proibir qualquer negociação de uso da terra'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 25:15–16 mostra que não se vendia a posse perpétua da terra, mas o período de colheitas.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 26:1–2, quais duas práticas são colocadas lado a lado como alerta inicial?',
+      opcoes: [
+        'Não fazer ídolos nem colunas esculpidas, e guardar os sábados com reverência ao santuário',
+        'Não plantar oliveiras nem construir cisternas',
+        'Não celebrar a Páscoa nem oferecer primícias',
+        'Não nomear levitas nem recolher o dízimo'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 26:1–2 une fidelidade exclusiva a Deus e respeito pelo descanso e pelo culto.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 26, a obediência traz bênçãos de paz, chuva e segurança, enquanto a rebeldia persistente traz disciplina e dispersão.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 26:3–39 apresenta o contraste clássico de bênçãos e maldições da aliança.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual promessa de esperança encerra o discurso das consequências em Levítico 26:40–45?',
+      opcoes: [
+        'Se confessarem sua culpa e se humilharem, Deus se lembrará da aliança e não os rejeitará por completo',
+        'A aliança será anulada para sempre e substituída por outro povo',
+        'O exílio impedirá qualquer retorno futuro à terra',
+        'Apenas os estrangeiros poderão restaurar o culto'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 26:44–45 afirma que a fidelidade de Deus supera a infidelidade humana.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o assunto central de Levítico 27?',
+      opcoes: [
+        'Regras sobre votos, consagrações especiais, resgate e dízimos pertencentes ao Senhor',
+        'Narrativa da morte de Moisés nas planícies de Moabe',
+        'Organização militar das doze tribos para a travessia do Jordão',
+        'Genealogia completa dos juízes de Israel'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 27 trata da avaliação e do resgate de votos, pessoas, animais, casas e dízimos consagrados.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Segundo Levítico 27:30, a quem pertencia o dízimo da terra (sementes e frutos das árvores)?',
+      opcoes: [
+        'Ao Senhor — era santo ao Senhor',
+        'Ao governador egípcio mais próximo',
+        'Aos comerciantes das rotas do deserto',
+        'Apenas aos chefes de família sem vínculo com o culto'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 27:30 declara: "Também todo o dízimo da terra... é do Senhor; é santo ao Senhor."'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Levítico 27:34 encerra o livro?',
+      opcoes: [
+        'Indica que esses são os mandamentos ordenados pelo Senhor a Moisés para os filhos de Israel no monte Sinai',
+        'Registra a entrada imediata de Josué em Jericó',
+        'Anuncia o fim das ofertas pelo pecado no deserto',
+        'Transfere a redação da lei para os reis de Judá'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 27:34 fecha o ciclo legislativo dado no Sinai antes da transição para Números.'
+    }
   ]
+};
 };
