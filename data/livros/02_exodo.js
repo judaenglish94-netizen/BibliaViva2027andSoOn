@@ -1492,5 +1492,119 @@ window.QUIZ_LIVROS['02_exodo'] = {
       correta: 0,
       feedbackErro: 'Atualizar o sw.js e forçar o recarregamento garante que o Cloudflare Pages sirva o ficheiro novo.'
     }
+  ],
+  30: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Êxodo 38, o que foi feito com o bronze recolhido dos espelhos das mulheres que serviam à porta da tenda?',
+      opcoes: [
+        'A bacia (pia) de bronze e o seu pedestal',
+        'O altar dos holocaustos',
+        'As estacas do pátio externo',
+        'A moldura da porta do Santíssimo'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 38:8 relata que Bezalel fez a bacia de bronze e sua base com os espelhos das mulheres.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Êxodo 38 registra o balanço detalhado do ouro, da prata e do bronze usados na obra do tabernáculo.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Itamar, filho de Arão, liderou a prestação de contas dos materiais (Êxodo 38:21–31).'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'De onde veio a maior parte da prata contabilizada para as bases e ganchos do tabernáculo em Êxodo 38?',
+      opcoes: [
+        'Do resgate de meio siclo pago por cada homem recenseado',
+        'De impostos cobrados dos mercadores fenícios',
+        'De empréstimos feitos às famílias de Midiã',
+        'De ouro derretido do bezerro de ouro'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 38:25–27 liga a prata ao censo dos 603.550 homens a partir de 20 anos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que foi gravado na lâmina de ouro puro presa ao turbante sacerdotal em Êxodo 39:30?',
+      opcoes: [
+        'Santidade ao Senhor',
+        'O Deus de Abraão',
+        'Israel, povo eleito',
+        'Paz sobre o acampamento'
+      ],
+      correta: 0,
+      feedbackErro: 'A lâmina frontal da mitra trazia a inscrição "Santidade ao Senhor" (Êxodo 39:30).'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: ao inspecionar toda a obra concluída em Êxodo 39:43, Moisés abençoou o povo.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Moisés viu que tudo fora feito exatamente como o Senhor ordenara e os abençoou.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em qual data Moisés recebeu a ordem de levantar e armar o tabernáculo em Êxodo 40?',
+      opcoes: [
+        'No primeiro dia do primeiro mês do segundo ano',
+        'No décimo dia do sétimo mês do primeiro ano',
+        'No último dia do mês da Páscoa',
+        'Sete dias após a saída de Gosén'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:2 e 40:17 marcam a inauguração no 1º dia do 1º mês do 2º ano.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi o primeiro móvel colocado dentro do tabernáculo e protegido pelo véu em Êxodo 40?',
+      opcoes: [
+        'A arca do testemunho (aliança)',
+        'O altar do incenso',
+        'A mesa dos pães',
+        'O candelabro de ouro'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:20–21 mostra Moisés colocando o testemunho na arca e estendendo o véu.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Por que Moisés não conseguiu entrar na tenda da congregação ao final de Êxodo 40?',
+      opcoes: [
+        'Porque a nuvem cobria a tenda e a glória do Senhor enchia o tabernáculo',
+        'Porque a entrada ainda não havia sido terminada',
+        'Porque Arão proibiu o acesso antes do sacrifício',
+        'Porque havia uma tempestade de areia'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:34–35 destaca a plenitude da glória divina enchendo o santuário.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como a nuvem do Senhor guiava as jornadas de Israel no encerramento de Êxodo 40?',
+      opcoes: [
+        'Quando a nuvem se levantava, o povo partia; enquanto permanecia, não se moviam',
+        'O povo partia sempre no primeiro dia de cada semana',
+        'Moisés decidia as marchas apenas pelo mapa de Jetro',
+        'A nuvem aparecia somente uma vez por ano'
+      ],
+      correta: 0,
+      feedbackErro: 'Êxodo 40:36–38 mostra a dependência contínua da direção visível de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Que ponte teológica o encerramento de Êxodo 40 cria diretamente para o início de Levítico?',
+      opcoes: [
+        'Deus passou a habitar no meio do povo; agora é preciso aprender como se aproximar de Sua santidade',
+        'A aliança foi encerrada e não havia mais necessidade de culto',
+        'O povo recebeu permissão para adorar sem sacrifícios nem sacerdotes',
+        'O livro termina com o retorno definitivo de Israel ao Egito'
+      ],
+      correta: 0,
+      feedbackErro: 'Com a glória habitando na tenda (Êxodo 40), Levítico 1 ensina como o povo deve se apresentar diante de Deus.'
+    }
   ]
 };
