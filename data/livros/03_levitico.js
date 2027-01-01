@@ -228,5 +228,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 7:37–38 funciona como fecho do manual de ofertas antes da consagração sacerdotal.'
     }
+  ],
+  33: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 8, quem realizou a cerimónia de consagração de Arão e dos seus filhos para o sacerdócio?',
+      opcoes: [
+        'Moisés, diante da tenda da congregação',
+        'Apenas os anciãos das doze tribos',
+        'Josué, no altar do incenso',
+        'Um anjo no monte Sinai'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 8:1–6 mostra Moisés reunindo a congregação e conduzindo a investidura de Arão e dos filhos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual óleo foi usado para ungir o tabernáculo, os seus utensílios e os sacerdotes em Levítico 8?',
+      opcoes: [
+        'O azeite da unção consagrado',
+        'Azeite comum de cozinha sem especiarias',
+        'Óleo de sésamo misturado com vinho',
+        'Bálsamo importado do Egito após o êxodo'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 8:10–12 registra a unção com o óleo santo preparado segundo Êxodo 30.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: na consagração sacerdotal, Moisés pôs sangue do carneiro na ponta da orelha direita, no polegar da mão direita e no polegar do pé direito de Arão e dos filhos.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 8:23–24 simboliza a consagração do ouvir, do agir e do andar a serviço de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Durante quantos dias Arão e os seus filhos tiveram de permanecer à entrada da tenda da congregação na consagração (Levítico 8:33–35)?',
+      opcoes: [
+        'Sete dias',
+        'Três dias',
+        'Quarenta dias',
+        'Um único dia'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 8:33–35 fixa sete dias de consagração contínua para não morrerem.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'No oitavo dia (Levítico 9), o que Arão fez logo após concluir as ofertas pelo povo?',
+      opcoes: [
+        'Levantou as mãos para o povo e abençoou-o',
+        'Desmontou o altar de bronze para partir',
+        'Fechou a porta da tenda por um mês',
+        'Entregou o cajado a Moisés para assumir o altar'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 9:22 relata que Arão ergueu as mãos e abençoou o povo antes de descer.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 9:24, fogo saiu de diante do Senhor e consumiu o holocausto e as gorduras sobre o altar.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: a manifestação de fogo confirmou a aceitação divina, levando o povo a aclamar e prostrar-se.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual foi o pecado de Nadabe e Abiú em Levítico 10:1–2?',
+      opcoes: [
+        'Ofereceram fogo estranho (não ordenado) diante do Senhor',
+        'Recusaram-se a vestir as túnicas sacerdotais',
+        'Roubaram prata do tesouro da congregação',
+        'Comeram pão fermentado dentro do Santo dos Santos'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 10:1–2 condena o uso de fogo estranho, não autorizado pelo Senhor.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Que reação Moisés exigiu de Arão, Eleazar e Itamar após a morte de Nadabe e Abiú (Levítico 10:6)?',
+      opcoes: [
+        'Não descobrissem a cabeça nem rasgassem as vestes, para não morrerem',
+        'Deixassem o acampamento imediatamente por quarenta dias',
+        'Apagassem o fogo do altar de bronze',
+        'Oferecessem um novo holocausto em silêncio no monte'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 10:6 proíbe sinais públicos de luto que interferissem no serviço sagrado em curso.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Que proibição específica surge logo após o episódio de Nadabe e Abiú em Levítico 10:8–9?',
+      opcoes: [
+        'Não beber vinho nem bebida fermentada ao entrar na tenda da congregação',
+        'Não usar sandálias no pátio externo',
+        'Não falar com os levitas durante o sábado',
+        'Não tocar nos pães da proposição'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 10:9–10 liga a abstinência de álcool à clareza para discernir entre o santo e o profano.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Por que Moisés se irritou inicialmente com Eleazar e Itamar em Levítico 10:16–20, e como o assunto se resolveu?',
+      opcoes: [
+        'Porque não tinham comido o bode da oferta pelo pecado no lugar santo; a explicação de Arão convenceu Moisés',
+        'Porque haviam deixado o incensário cair no chão; foram substituídos no mesmo dia',
+        'Porque dividiram a oferta com os estrangeiros; houve novo censo',
+        'Porque queimaram o azeite fora do altar; o tabernáculo foi fechado'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 10:16–20 mostra Arão explicando o luto que impediu comer a oferta, e Moisés aceitou.'
+    }
   ]
 };
