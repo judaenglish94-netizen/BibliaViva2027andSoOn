@@ -684,5 +684,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Do perdão anual (cap. 16) ao respeito pela vida e pela família (caps. 17–18), a santidade abrange tudo.'
     }
+  ],
+  37: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual princípio abre a seção de ética comunitária de Levítico 19?',
+      opcoes: [
+        'A santidade de Deus como fundamento para a vida moral: "Santos sereis, porque eu, o Senhor, vosso Deus, sou santo"',
+        'A divisão das terras por sorteio antes de atravessar o Jordão',
+        'A substituição dos sacerdotes por juízes locais',
+        'A isenção de impostos para os mercadores'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 19:2 estabelece o chamado à santidade no cotidiano.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 19:9–10, qual era a orientação sobre a colheita nos campos e nas vinhas?',
+      opcoes: [
+        'Não colher até as bordas nem catar as sobras, deixando-as para os pobres e estrangeiros',
+        'Queimar toda a sobra para não haver comércio paralelo',
+        'Guardar tudo nos armazéns reais por três anos',
+        'Exportar o excedente antes da festa das primícias'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 19:9–10 institucionaliza a proteção social por meio das sobras da colheita.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: o mandamento "Amarás o teu próximo como a ti mesmo" aparece originalmente em Levítico 19:18.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 19:18 resume a justiça relacional dentro da comunidade da aliança.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual exigência de justiça comercial aparece em Levítico 19:35–36?',
+      opcoes: [
+        'Usar balanças, pesos e medidas justos e exatos',
+        'Cobrar juros dobrados dos estrangeiros',
+        'Fixar preços únicos apenas para o gado',
+        'Proibir trocas fora dos dias de sábado'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 19:35–36 liga honestidade em pesos e medidas à fidelidade a Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 20, qual era a resposta comunitária prevista para quem entregasse filhos a Moloque?',
+      opcoes: [
+        'Pena capital (apedrejamento pela congregação) e separação definitiva do povo',
+        'Multa de um quinto do valor do rebanho',
+        'Afastamento do altar por sete dias',
+        'Troca de tribo no censo seguinte'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 20:2–5 trata o culto a Moloque como grave quebra da aliança que contamina o santuário.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Levítico 20 reforça que Israel deveria se distinguir das nações expulsas por causa de suas práticas.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 20:22–26 liga a permanência na terra à separação moral e ritual.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era a principal restrição de luto imposta aos sacerdotes comuns em Levítico 21:1–4?',
+      opcoes: [
+        'Não se contaminar com cadáveres, exceto por parentes próximos definidos em lei',
+        'Não participar de nenhuma refeição da família durante o ano',
+        'Raspar a cabeça toda semana antes do pôr do sol',
+        'Deixar o acampamento sempre que houvesse funeral'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 21:1–4 delimita exceções estritas de luto para preservar a consagração sacerdotal.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Por que o sumo sacerdote tinha exigências ainda mais rígidas sobre casamento e luto em Levítico 21:10–15?',
+      opcoes: [
+        'Porque trazia sobre si o óleo da unção e representava o povo diante de Deus',
+        'Porque não possuía descendência na tribo de Levi',
+        'Porque era proibido de entrar no pátio externo',
+        'Porque acumulava funções militares no deserto'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 21:10–15 vincula a pureza do sumo sacerdote à santidade do óleo da unção.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Em Levítico 21:16–23, o que acontecia se um descendente de Arão tivesse algum defeito físico?',
+      opcoes: [
+        'Não podia se aproximar para oferecer o pão de Deus, mas continuava comendo das porções santas',
+        'Era expulso da tribo de Levi e perdia toda herança',
+        'Era obrigado a oferecer o dobro de animais no altar',
+        'Assumia o lugar do sumo sacerdote no Dia da Expiação'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 21:21–23 separa a aptidão ritual para o altar do sustento garantido ao clã.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o fio condutor de Levítico 19–21?',
+      opcoes: [
+        'A santidade não fica restrita ao altar: ela molda justiça social, família e conduta sacerdotal',
+        'As ofertas substituem qualquer responsabilidade com o próximo',
+        'Apenas os levitas têm obrigação de guardar os mandamentos',
+        'A lei de pureza deixa de ter relação com a presença de Deus'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 19–21 une ética cotidiana, proteção aos vulneráveis e reverência ao culto.'
+    }
   ]
 };
