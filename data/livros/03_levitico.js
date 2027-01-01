@@ -456,5 +456,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 13:52 e 57 determinam queimar no fogo a peça contaminada que não se purificou.'
     }
+  ],
+  35: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 14, qual era o primeiro passo do ritual de purificação de alguém curado de lepra?',
+      opcoes: [
+        'O sacerdote saía para fora do arraial e examinava a pessoa com duas aves vivas e puras, madeira de cedro, carmesim e hissopo',
+        'A pessoa entrava diretamente no Santo dos Santos com um incensário',
+        'O sacerdote queimava todos os animais do rebanho do ofertante',
+        'Era feita uma leitura pública do censo diante das doze tribos'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 14:2–7 descreve o exame fora do acampamento e o rito com duas aves, cedro, carmesim e hissopo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que acontecia com as duas aves no ritual inicial de Levítico 14:5–7?',
+      opcoes: [
+        'Uma era imolada sobre água corrente num vaso de barro e a outra, banhada no sangue, era solta no campo',
+        'Ambas eram soltas no deserto sem qualquer aspersão',
+        'Ambas eram cozidas e repartidas entre os anciãos',
+        'Uma era levada ao altar do incenso e a outra guardada na arca'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 14:5–7 associa o sangue na água corrente à purificação e a soltura da ave viva à libertação.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: no sétimo dia da purificação em Levítico 14, o purificado raspava todos os pelos do corpo, inclusive cabeça, sobrancelhas e barba, e lavava as roupas.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 14:8–9 determina a depilação completa e o banho antes do oitavo dia.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que o sacerdote fazia com o óleo no oitavo dia da purificação de Levítico 14:14–18?',
+      opcoes: [
+        'Aplicava óleo sobre o sangue na orelha direita, no polegar direito e no pé direito, e derramava o restante na cabeça',
+        'Usava o óleo apenas para untar as sandálias do ofertante',
+        'Misturava o óleo com vinagre e aspergia sobre as tendas vizinhas',
+        'Guardava todo o óleo fora do pátio sem tocar o altar'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 14:17–18 mostra a unção com azeite sobre os mesmos pontos marcados pelo sangue.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 14:33–53, o que deveria ser feito se uma casa apresentasse mofo/mancha persistente que se espalhava após reparos e nova inspeção?',
+      opcoes: [
+        'A casa era demolida e os materiais levados para fora da cidade, a um lugar impuro',
+        'Era coberta com cal branca e reaberta no mesmo dia',
+        'Passava a pertencer aos levitas como moradia permanente',
+        'Era isolada apenas durante o período das chuvas'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 14:43–45 ordena demolir e remover os destroços da casa incuravelmente contaminada.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Levítico 14 encerra a seção sobre lepra resumindo as regras para lesões de pele, roupas e casas.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 14:54–57 funciona como conclusão didática de todo o protocolo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o tema central de Levítico 15?',
+      opcoes: [
+        'Leis de impureza e purificação relacionadas a fluxos corporais',
+        'Regras para a partilha de terras após a conquista de Canaã',
+        'Calendário de viagens das caravanas comerciais',
+        'Instruções para a fundição do candelabro de ouro'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 15 trata das impurezas e dos ritos de lavagem ligados a fluxos corporais masculinos e femininos.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 15, qual era a prática comum de limpeza exigida após o encerramento de um fluxo ou contato contaminado?',
+      opcoes: [
+        'Lavar as vestes e banhar o corpo em água, aguardando o entardecer',
+        'Queimar a tenda inteira e mudar de tribo',
+        'Jejum de quarenta dias sem beber água',
+        'Apresentar um touro inteiro toda manhã'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 15 repete o padrão de lavar roupas, banhar-se em água e aguardar até a tarde.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Que ofertas eram apresentadas no oitavo dia quando o fluxo era prolongado ou anormal em Levítico 15?',
+      opcoes: [
+        'Duas rolas ou dois pombinhos (um para oferta pelo pecado e outro para holocausto)',
+        'Três carneiros e um cesto de pães fermentados',
+        'Apenas incenso e sal marinho',
+        'Um novilho sem manchas e vinho puro'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 15:14–15 e 29–30 indicam duas rolas ou dois pombinhos perante o sacerdote.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o propósito final declarado no encerramento de Levítico 15:31?',
+      opcoes: [
+        'Separar os filhos de Israel das suas impurezas para que não morram ao contaminar o tabernáculo que está entre eles',
+        'Substituir o sacerdócio de Arão pelos chefes de família',
+        'Dispensa definitiva de qualquer oferta pelo pecado',
+        'Proibir a entrada de estrangeiros no acampamento para sempre'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 15:31 sublinha a proteção da presença de Deus no meio do povo.'
+    }
   ]
 };
