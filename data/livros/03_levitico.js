@@ -798,5 +798,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 19–21 une ética cotidiana, proteção aos vulneráveis e reverência ao culto.'
     }
+  ],
+  38: [
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 22, quem estava autorizado a comer das ofertas sagradas consagradas a Deus?',
+      opcoes: [
+        'Arão, seus filhos e os membros autorizados da casa sacerdotal em condições de pureza',
+        'Qualquer morador do acampamento, independentemente de pureza',
+        'Apenas os chefes militares das doze tribos',
+        'Mercadores estrangeiros que passassem pela tenda'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 22:1–16 regula o acesso às coisas sagradas e exige pureza ritual para comê-las.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual exigência sobre os animais apresentados em ofertas voluntárias ou por voto se destaca em Levítico 22:19–21?',
+      opcoes: [
+        'Serem machos sem defeito (quando exigido), para que a oferta seja aceita',
+        'Terem chifres partidos para simbolizar humildade',
+        'Serem os mais velhos e fracos do rebanho',
+        'Terem sido comprados fora de Israel'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 22:20–21 proíbe ofertas com defeito, pois Deus merece o que há de íntegro.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 23, o sábado semanal aparece logo no início como assembleia sagrada e dia de descanso.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 23:3 abre o calendário das festas solenes lembrando o descanso sabático.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Quais das seguintes celebrações fazem parte do calendário de Levítico 23?',
+      opcoes: [
+        'Páscoa, Pães Asmos, Primícias, Semanas (Pentecostes), Trombetas, Dia da Expiação e Tabernáculos',
+        'Purim, Hanukkah, Ano Novo solar e festa da colheita de outono apenas',
+        'Apenas a Páscoa e o Dia da Expiação',
+        'Somente a consagração dos juízes e o jubileu mensal'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 23 reúne as estações fixas do Senhor ao longo do ano litúrgico.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual era o sentido da Festa dos Tabernáculos (Cabanas) descrita em Levítico 23:39–43?',
+      opcoes: [
+        'Celebrar a colheita e lembrar que Deus fez Israel habitar em tendas ao tirá-lo do Egito',
+        'Comemorar a conquista definitiva de Jerusalém por Davi',
+        'Substituir o descanso semanal por um jejum de sete dias',
+        'Registrar o censo dos levitas no deserto'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 23:42–43 une gratidão pela colheita e memória da peregrinação no deserto.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 24:1–4, o azeite para o candelabro devia ser puro e de azeitonas batidas, para que as lâmpadas ardessem continuamente.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Arão mantinha as lâmpadas acesas do entardecer até o amanhecer diante do Senhor.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Quantos pães compunham a oferta contínua sobre a mesa de ouro em Levítico 24:5–9?',
+      opcoes: [
+        'Doze pães (em duas fileiras de seis), trocados todo sábado',
+        'Sete pães, trocados a cada lua nova',
+        'Três pães, trocados no Dia da Expiação',
+        'Vinte e quatro pães, trocados diariamente'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 24:5–8 associa os doze pães às doze tribos de Israel na presença contínua de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que desencadeou a severa sentença sobre blasfêmia em Levítico 24:10–16?',
+      opcoes: [
+        'Uma discussão no acampamento em que o filho de uma mulher israelita e de um pai egípcio blasfemou o Nome',
+        'O roubo dos pães da proposição por um sacerdote',
+        'A recusa de uma tribo em participar do sábado',
+        'A queda do candelabro durante a noite'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 24:10–16 relata o episódio e fixa a gravidade de profanar o Nome do Senhor.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual princípio jurídico de proporcionalidade é citado em Levítico 24:19–20 no contexto de lesões?',
+      opcoes: [
+        '"Fratura por fratura, olho por olho, dente por dente"',
+        '"Multa dobrada para qualquer ofensa verbal"',
+        '"Exílio perpétuo por qualquer ferimento leve"',
+        '"Perdão automático sem testemunhas"'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 24:19–20 expressa a justiça proporcional (lei de talião), aplicando-se igualmente a naturais e estrangeiros.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Levítico 24:22 resume a aplicação da lei na comunidade?',
+      opcoes: [
+        'Uma mesma lei valia tanto para o estrangeiro quanto para o natural da terra',
+        'Apenas os descendentes de Arão respondiam perante a lei',
+        'Estrangeiros ficavam isentos de qualquer norma comunitária',
+        'A lei só entrava em vigor após a construção do templo'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 24:22 afirma igualdade jurídica básica no acampamento.'
+    }
   ]
 };
