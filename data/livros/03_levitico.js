@@ -1028,4 +1028,3 @@ window.QUIZ_LIVROS['03_levitico'] = {
     }
   ]
 };
-};
