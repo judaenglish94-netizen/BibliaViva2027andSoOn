@@ -6,6 +6,9 @@ const ASSETS = [
   './app.js',
   './manifest.json',
   './data/plano.js',
+  './data/livros/01_genesis.js',
+  './data/livros/02_exodo.js',
+  './data/livros/03_levitico.js',
   './bibliaicon.png'
 ];
 
@@ -28,10 +31,21 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  // Não faz cache de chamadas do Supabase
-  if (event.request.url.includes('supabase.co')) return;
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  if (request.url.includes('supabase.co')) return;
 
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    caches.match(request).then((cached) => {
+      if (cached) return cached;
+      return fetch(request).then((response) => {
+        if (!response || response.status !== 200 || response.type !== 'basic') {
+          return response;
+        }
+        const clone = response.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+        return response;
+      });
+    })
   );
 });
