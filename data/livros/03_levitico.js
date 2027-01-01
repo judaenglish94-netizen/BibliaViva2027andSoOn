@@ -570,5 +570,119 @@ window.QUIZ_LIVROS['03_levitico'] = {
       correta: 0,
       feedbackErro: 'Levítico 15:31 sublinha a proteção da presença de Deus no meio do povo.'
     }
+  ],
+  36: [
+    {
+      tipo: 'central',
+      pergunta: 'Qual é o evento central de Levítico 16?',
+      opcoes: [
+        'O Dia da Expiação (Yom Kippur), rito anual de purificação do santuário e do povo',
+        'A consagração dos muros de Jericó',
+        'A instituição da Páscoa no Egito',
+        'A escolha do primeiro rei de Israel'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 16 estabelece o Dia da Expiação anual para purificar o santuário, os sacerdotes e Israel.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'No Dia da Expiação, qual era a função dos dois bodes escolhidos por sorte em Levítico 16?',
+      opcoes: [
+        'Um era sacrificado como oferta pelo pecado ao Senhor; o outro (bode emissário) enviava os pecados de Israel ao deserto',
+        'Ambos eram queimados inteiros no altar do incenso',
+        'Um ia para o Egito e o outro ficava no pátio externo',
+        'Ambos substituíam os sacerdotes por um ano'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 16:7–10 e 20–22 dividem o rito entre a oferta pelo pecado e a remoção simbólica da culpa para o deserto.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: em Levítico 16, o sumo sacerdote podia entrar no Santo dos Santos a qualquer dia do ano, desde que levasse incenso.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 1,
+      feedbackErro: 'Falso: Levítico 16:2 e 34 determinam que a entrada no Santo dos Santos ocorria apenas uma vez por ano, com rito específico.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Em Levítico 17:11, qual fundamento teológico é dado para a proibição de comer sangue?',
+      opcoes: [
+        'A vida da carne está no sangue, dado sobre o altar para fazer expiação',
+        'O sangue era usado para tingir as tendas dos levitas',
+        'O sangue impedia a fermentação do pão da proposição',
+        'A lei só valia durante a travessia do mar Vermelho'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 17:11 liga o sangue à vida e à expiação no altar.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'O que o ofertante devia fazer com o sangue de um animal abatido para alimento fora do sacrifício, segundo Levítico 17:13?',
+      opcoes: [
+        'Derramá-lo na terra e cobri-lo com pó',
+        'Guardá-lo em vasos de bronze no pátio',
+        'Misturá-lo com azeite para ungir o gado',
+        'Levado ao altar do incenso ao entardecer'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 17:13 ordena derramar o sangue e cobri-lo com terra.'
+    },
+    {
+      tipo: 'curiosidade',
+      format: 'vf',
+      pergunta: 'Verdadeiro ou falso: Levítico 18 proíbe relações sexuais ilícitas e práticas que contaminavam a terra, contrastando Israel com o Egito e Canaã.',
+      opcoes: ['Verdadeiro', 'Falso'],
+      correta: 0,
+      feedbackErro: 'Verdadeiro: Levítico 18:1–5 e 24–30 enquadram as leis sexuais e familiares como preservação da santidade do povo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual prática idolátrica e cruel é expressamente proibida em Levítico 18:21?',
+      opcoes: [
+        'Entregar descendentes para passarem pelo fogo a Moloque',
+        'Construir altares de pedra sem ferro',
+        'Colher espigas nas bordas do campo',
+        'Guardar o sétimo dia para descanso'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 18:21 proíbe consagrar filhos a Moloque, profanando o nome de Deus.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Qual advertência sobre a terra aparece em Levítico 18:25–28?',
+      opcoes: [
+        'A terra se contaminava e "vomitava" seus habitantes quando as abominações se acumulavam',
+        'A terra deixava de produzir chuva apenas nas montanhas',
+        'A terra passava a pertencer aos estrangeiros por sorteio',
+        'A terra exigia um novo censo a cada três anos'
+      ],
+      correta: 0,
+      feedbackErro: 'Levítico 18:25–28 mostra que a permanência na terra dependia de fidelidade moral e ritual.'
+    },
+    {
+      tipo: 'curiosidade',
+      pergunta: 'Qual refrão abre e encerra a lógica de Levítico 16–18 sobre a conduta de Israel?',
+      opcoes: [
+        '"Eu sou o Senhor, vosso Deus" (santidade ligada à aliança)',
+        '"Façam para si um rei como todas as nações"',
+        '"Não haverá mais ofertas até a chegada dos juízes"',
+        '"O tabernáculo será desmontado para sempre"'
+      ],
+      correta: 0,
+      feedbackErro: 'A autoridade de Levítico repousa na identidade do Deus da aliança que resgatou o povo.'
+    },
+    {
+      tipo: 'central',
+      pergunta: 'Como Levítico 16–18 conecta o culto ao dia a dia da comunidade?',
+      opcoes: [
+        'Mostra que a expiação no altar não separa a fé da ética familiar, corporal e social',
+        'Limita a santidade apenas ao sumo sacerdote dentro do véu',
+        'Substitui a obediência moral por rituais de purificação',
+        'Adia qualquer exigência de santidade para depois do exílio'
+      ],
+      correta: 0,
+      feedbackErro: 'Do perdão anual (cap. 16) ao respeito pela vida e pela família (caps. 17–18), a santidade abrange tudo.'
+    }
   ]
 };
