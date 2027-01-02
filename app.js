@@ -466,21 +466,27 @@ async function finishQuiz() {
 
   const existing = state.progress[day];
   const bestNota = existing ? Math.max(existing.nota, score) : score;
-  const status = day < todayDay() ? 'recuperado' : 'concluido';
+  const status = existing ? existing.status : (day < todayDay() ? 'recuperado' : 'concluido');
 
-  await sb.from('progresso_usuario').upsert({
+  const { error } = await sb.from('progresso_usuario').upsert({
     user_id: state.user.id,
     dia: day,
     nota: bestNota,
-    status: existing ? existing.status : status,
+    status: status,
     data_conclusao: new Date().toISOString()
   }, { onConflict: 'user_id,dia' });
+
+  if (error) {
+    openNotice('Erro ao salvar no banco', `Não foi possível registrar sua nota: ${error.message}`);
+    console.error('Erro upsert progresso_usuario:', error);
+    return;
+  }
 
   await loadProgress();
   renderCalendar();
   renderSelectedDay();
 
-  $('result-score').textContent = `${score} / 10`;
+  $('result-score').textContent = `${score} / ${state.quiz.questions.length}`;
   $('result-best').textContent = `Melhor nota registrada no Dia ${day}: ${bestNota}/10`;
   showPanel('result');
 }
